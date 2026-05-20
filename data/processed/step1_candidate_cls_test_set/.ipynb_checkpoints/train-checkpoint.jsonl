@@ -1,0 +1,1068 @@
+{"text": "Candidate: kids, elderly users, researchers… the interface has to work for all of them\nContext: kids, elderly users, researchers… the interface has to work for all of them", "labels": "requirement"}
+{"text": "Candidate: simple navigation\nContext: simple navigation", "labels": "requirement"}
+{"text": "Candidate: clear labels\nContext: clear labels", "labels": "requirement"}
+{"text": "Candidate: power users—like librarians or researchers—need advanced features\nContext: power users—like librarians or researchers—need advanced features", "labels": "requirement"}
+{"text": "Candidate: maybe different modes or levels of complexity\nContext: maybe different modes or levels of complexity", "labels": "requirement"}
+{"text": "Candidate: researchers… the interface has to work for all of them\nContext: You've got kids, elderly users, researchers… the interface has to work for all of them.", "labels": "requirement"}
+{"text": "Candidate: You've got kids, elderly users, researchers… the interface has to work for all of them\nContext: You've got kids, elderly users, researchers… the interface has to work for all of them.", "labels": "requirement"}
+{"text": "Candidate: You've got kids, elderly users, researchers… the interface has to work for all of them.\nContext: You've got kids, elderly users, researchers… the interface has to work for all of them.", "labels": "requirement"}
+{"text": "Candidate: simple navigation\nContext: So, simple navigation, clear labels, no clutter.", "labels": "requirement"}
+{"text": "Candidate: clear labels\nContext: So, simple navigation, clear labels, no clutter.", "labels": "requirement"}
+{"text": "Candidate: power users—like librarians or researchers—need advanced features\nContext: But at the same time, power users—like librarians or researchers—need advanced features.", "labels": "requirement"}
+{"text": "Candidate: But at the same time, power users—like librarians or researchers—need advanced features\nContext: But at the same time, power users—like librarians or researchers—need advanced features.", "labels": "requirement"}
+{"text": "Candidate: But at the same time\nContext: But at the same time, power users—like librarians or researchers—need advanced features.", "labels": "not_requirement"}
+{"text": "Candidate: But at the same time, power users—like librarians or researchers—need advanced features.\nContext: But at the same time, power users—like librarians or researchers—need advanced features.", "labels": "requirement"}
+{"text": "Candidate: So maybe different modes or levels of complexity\nContext: So maybe different modes or levels of complexity.", "labels": "requirement"}
+{"text": "Candidate: So maybe different modes or levels of complexity.\nContext: So maybe different modes or levels of complexity.", "labels": "requirement"}
+{"text": "Candidate: That's tricky, because too many options can overwhelm people\nContext: That's tricky, because too many options can overwhelm people.", "labels": "not_requirement"}
+{"text": "Candidate: because too many options can overwhelm people\nContext: That's tricky, because too many options can overwhelm people.", "labels": "not_requirement"}
+{"text": "Candidate: That's tricky, because too many options can overwhelm people.\nContext: That's tricky, because too many options can overwhelm people.", "labels": "not_requirement"}
+{"text": "Candidate: It should be quick—like a couple of taps\nContext: It should be quick—like a couple of taps", "labels": "requirement"}
+{"text": "Candidate: check-in. How do you usually do it?\\nParticipant: Online, always\nContext: check-in. How do you usually do it?\\nParticipant: Online, always", "labels": "requirement"}
+{"text": "Candidate: Enter booking reference\nContext: Enter booking reference", "labels": "requirement"}
+{"text": "Candidate: confirm details\nContext: confirm details", "labels": "requirement"}
+{"text": "Candidate: pick a seat\nContext: pick a seat", "labels": "requirement"}
+{"text": "Candidate: get the boarding pass\nContext: get the boarding pass", "labels": "requirement"}
+{"text": "Candidate: It would be nice if it remembered me so I don't have to type everything every time\nContext: It would be nice if it remembered me so I don't have to type everything every time", "labels": "requirement"}
+{"text": "Candidate: So optional accounts?\\nParticipant: Exactly\nContext: So optional accounts?\\nParticipant: Exactly", "labels": "requirement"}
+{"text": "Candidate: I hate airport queues\nContext: I hate airport queues.", "labels": "not_requirement"}
+{"text": "Candidate: I hate airport queues.\nContext: I hate airport queues.", "labels": "not_requirement"}
+{"text": "Candidate: It should be quick—like a couple of taps and done\nContext: It should be quick—like a couple of taps and done.", "labels": "requirement"}
+{"text": "Candidate: It should be quick—like a couple of taps and done.\nContext: It should be quick—like a couple of taps and done.", "labels": "requirement"}
+{"text": "Candidate: pick a seat\nContext: Enter booking reference, confirm details, pick a seat, get the boarding pass.", "labels": "requirement"}
+{"text": "Candidate: confirm details\nContext: Enter booking reference, confirm details, pick a seat, get the boarding pass.", "labels": "requirement"}
+{"text": "Candidate: Enter booking reference\nContext: Enter booking reference, confirm details, pick a seat, get the boarding pass.", "labels": "requirement"}
+{"text": "Candidate: get the boarding pass\nContext: Enter booking reference, confirm details, pick a seat, get the boarding pass.", "labels": "requirement"}
+{"text": "Candidate: It would be nice if it remembered me so I don't have to type everything every time\nContext: It would be nice if it remembered me so I don't have to type everything every time.", "labels": "requirement"}
+{"text": "Candidate: It would be nice if it remembered me so I don't have to type everything every time.\nContext: It would be nice if it remembered me so I don't have to type everything every time.", "labels": "requirement"}
+{"text": "Candidate: but… also not too intrusive\nContext: Yeah, but… also not too intrusive.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, but… also not too intrusive\nContext: Yeah, but… also not too intrusive.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, but… also not too intrusive.\nContext: Yeah, but… also not too intrusive.", "labels": "not_requirement"}
+{"text": "Candidate: I don't want to create an account just to check in once\nContext: I don't want to create an account just to check in once.", "labels": "not_requirement"}
+{"text": "Candidate: I don't want to create an account just to check in once.\nContext: I don't want to create an account just to check in once.", "labels": "not_requirement"}
+{"text": "Candidate: should the system support document management? Contracts, agreements?\\nParticipant: Oh, yeah, definitely\nContext: should the system support document management? Contracts, agreements?\\nParticipant: Oh, yeah, definitely", "labels": "requirement"}
+{"text": "Candidate: It'd be nice to attach documents to clients or listings\nContext: It'd be nice to attach documents to clients or listings", "labels": "requirement"}
+{"text": "Candidate: I have PDFs everywhere\nContext: I have PDFs everywhere.", "labels": "not_requirement"}
+{"text": "Candidate: I have PDFs everywhere.\nContext: I have PDFs everywhere.", "labels": "not_requirement"}
+{"text": "Candidate: It'd be nice to attach documents to clients or listings\nContext: It'd be nice to attach documents to clients or listings.", "labels": "requirement"}
+{"text": "Candidate: It'd be nice to attach documents to clients or listings.\nContext: It'd be nice to attach documents to clients or listings.", "labels": "requirement"}
+{"text": "Candidate: strong security but minimal friction?\\nParticipant: Exactly\nContext: strong security but minimal friction?\\nParticipant: Exactly", "labels": "requirement"}
+{"text": "Candidate: But don't make it a pain\nContext: But don't make it a pain.", "labels": "not_requirement"}
+{"text": "Candidate: But don't make it a pain.\nContext: But don't make it a pain.", "labels": "not_requirement"}
+{"text": "Candidate: I don't want to log in every five minutes or deal with\nContext: I don't want to log in every five minutes or deal with, uh… two-factor every time.", "labels": "not_requirement"}
+{"text": "Candidate: I don't want to log in every five minutes or deal with, uh… two-factor every time\nContext: I don't want to log in every five minutes or deal with, uh… two-factor every time.", "labels": "not_requirement"}
+{"text": "Candidate: uh… two-factor every time\nContext: I don't want to log in every five minutes or deal with, uh… two-factor every time.", "labels": "not_requirement"}
+{"text": "Candidate: I don't want to log in every five minutes or deal with, uh… two-factor every time.\nContext: I don't want to log in every five minutes or deal with, uh… two-factor every time.", "labels": "not_requirement"}
+{"text": "Candidate: I know that's contradictory\nContext: I know that's contradictory, but that's what I want.", "labels": "not_requirement"}
+{"text": "Candidate: I know that's contradictory, but that's what I want\nContext: I know that's contradictory, but that's what I want.", "labels": "not_requirement"}
+{"text": "Candidate: but that's what I want\nContext: I know that's contradictory, but that's what I want.", "labels": "not_requirement"}
+{"text": "Candidate: I know that's contradictory, but that's what I want.\nContext: I know that's contradictory, but that's what I want.", "labels": "not_requirement"}
+{"text": "Candidate: low latency is critical\nContext: low latency is critical", "labels": "requirement"}
+{"text": "Candidate: it should work reliably even if the internet connection is spotty\nContext: it should work reliably even if the internet connection is spotty", "labels": "requirement"}
+{"text": "Candidate: If it lags even a second or two during peak hours, it's basically unusable. Think Friday night, full house, phones ringing—every click needs to be instant\nContext: If it lags even a second or two during peak hours, it's basically unusable. Think Friday night, full house, phones ringing—every click needs to be instant", "labels": "requirement"}
+{"text": "Candidate: Hosts don't have time to wait for loading screens\nContext: Hosts don't have time to wait for loading screens.", "labels": "not_requirement"}
+{"text": "Candidate: Hosts don't have time to wait for loading screens.\nContext: Hosts don't have time to wait for loading screens.", "labels": "not_requirement"}
+{"text": "Candidate: If it lags even a second or two during peak hours\nContext: If it lags even a second or two during peak hours, it's basically unusable.", "labels": "requirement"}
+{"text": "Candidate: If it lags even a second or two during peak hours, it's basically unusable\nContext: If it lags even a second or two during peak hours, it's basically unusable.", "labels": "requirement"}
+{"text": "Candidate: If it lags even a second or two during peak hours, it's basically unusable.\nContext: If it lags even a second or two during peak hours, it's basically unusable.", "labels": "requirement"}
+{"text": "Candidate: phones ringing—every click needs to be instant\nContext: Think Friday night, full house, phones ringing—every click needs to be instant.", "labels": "requirement"}
+{"text": "Candidate: Think Friday night, full house, phones ringing—every click needs to be instant\nContext: Think Friday night, full house, phones ringing—every click needs to be instant.", "labels": "requirement"}
+{"text": "Candidate: Think Friday night, full house, phones ringing—every click needs to be instant.\nContext: Think Friday night, full house, phones ringing—every click needs to be instant.", "labels": "requirement"}
+{"text": "Candidate: and it should work reliably even if the internet connection is spotty\nContext: So yeah, low latency is critical, and it should work reliably even if the internet connection is spotty.", "labels": "requirement"}
+{"text": "Candidate: it should work reliably even if the internet connection is spotty\nContext: So yeah, low latency is critical, and it should work reliably even if the internet connection is spotty.", "labels": "requirement"}
+{"text": "Candidate: low latency is critical\nContext: So yeah, low latency is critical, and it should work reliably even if the internet connection is spotty.", "labels": "requirement"}
+{"text": "Candidate: What about performance during peak times, like sales or holidays?\\nParticipant: Oh yeah, that's when systems usually break. It should still work smoothly\nContext: What about performance during peak times, like sales or holidays?\\nParticipant: Oh yeah, that's when systems usually break. It should still work smoothly", "labels": "requirement"}
+{"text": "Candidate: I don't want to lose my booking\nContext: I don't want to lose my booking", "labels": "requirement"}
+{"text": "Candidate: Oh yeah, that's when systems usually break\nContext: Oh yeah, that's when systems usually break.", "labels": "requirement"}
+{"text": "Candidate: that's when systems usually break\nContext: Oh yeah, that's when systems usually break.", "labels": "requirement"}
+{"text": "Candidate: Oh yeah, that's when systems usually break.\nContext: Oh yeah, that's when systems usually break.", "labels": "requirement"}
+{"text": "Candidate: It should still work smoothly—no freezing\nContext: It should still work smoothly—no freezing, no errors.", "labels": "requirement"}
+{"text": "Candidate: It should still work smoothly—no freezing, no errors\nContext: It should still work smoothly—no freezing, no errors.", "labels": "requirement"}
+{"text": "Candidate: It should still work smoothly—no freezing, no errors.\nContext: It should still work smoothly—no freezing, no errors.", "labels": "requirement"}
+{"text": "Candidate: Even if it's slower, it shouldn't just… crash\nContext: Even if it's slower, it shouldn't just… crash.", "labels": "not_requirement"}
+{"text": "Candidate: Even if it's slower\nContext: Even if it's slower, it shouldn't just… crash.", "labels": "not_requirement"}
+{"text": "Candidate: it shouldn't just… crash\nContext: Even if it's slower, it shouldn't just… crash.", "labels": "not_requirement"}
+{"text": "Candidate: Even if it's slower, it shouldn't just… crash.\nContext: Even if it's slower, it shouldn't just… crash.", "labels": "not_requirement"}
+{"text": "Candidate: I can wait a few seconds\nContext: Like, I can wait a few seconds, but I don't want to lose my booking halfway through", "labels": "not_requirement"}
+{"text": "Candidate: but I don't want to lose my booking halfway through\nContext: Like, I can wait a few seconds, but I don't want to lose my booking halfway through", "labels": "requirement"}
+{"text": "Candidate: Like, I can wait a few seconds, but I don't want to lose my booking halfway through\nContext: Like, I can wait a few seconds, but I don't want to lose my booking halfway through", "labels": "requirement"}
+{"text": "Candidate: How do you usually borrow items?\\nParticipant: Self-checkout\nContext: How do you usually borrow items?\\nParticipant: Self-checkout", "labels": "requirement"}
+{"text": "Candidate: So the system should integrate with RFID hardware?\\nParticipant: Yeah, absolutely\nContext: So the system should integrate with RFID hardware?\\nParticipant: Yeah, absolutely", "labels": "requirement"}
+{"text": "Candidate: it has to be reliable—those kiosks can't just freeze mid-transaction\nContext: it has to be reliable—those kiosks can't just freeze mid-transaction", "labels": "requirement"}
+{"text": "Candidate: RFID kiosks, scan the card, scan the book, done\nContext: RFID kiosks, scan the card, scan the book, done.", "labels": "not_requirement"}
+{"text": "Candidate: RFID kiosks, scan the card, scan the book, done.\nContext: RFID kiosks, scan the card, scan the book, done.", "labels": "not_requirement"}
+{"text": "Candidate: And it has to be reliable—those kiosks can't just freeze mid-transaction\nContext: And it has to be reliable—those kiosks can't just freeze mid-transaction.", "labels": "requirement"}
+{"text": "Candidate: And it has to be reliable—those kiosks can't just freeze mid-transaction.\nContext: And it has to be reliable—those kiosks can't just freeze mid-transaction.", "labels": "requirement"}
+{"text": "Candidate: a quick way to jot down notes\nContext: a quick way to jot down notes", "labels": "requirement"}
+{"text": "Candidate: voice\nContext: voice", "labels": "requirement"}
+{"text": "Candidate: super fast\nContext: super fast", "labels": "requirement"}
+{"text": "Candidate: unstructured note-taking?\\nParticipant: Yeah\nContext: unstructured note-taking?\\nParticipant: Yeah", "labels": "requirement"}
+{"text": "Candidate: I should be able to… organize it\nContext: I should be able to… organize it", "labels": "requirement"}
+{"text": "Candidate: the system could suggest where it belongs\nContext: the system could suggest where it belongs", "labels": "requirement"}
+{"text": "Candidate: auto-classification?\\nParticipant: Yeah\nContext: auto-classification?\\nParticipant: Yeah", "labels": "requirement"}
+{"text": "Candidate: Hmm… maybe like a quick way to jot down notes\nContext: Hmm… maybe like a quick way to jot down notes.", "labels": "requirement"}
+{"text": "Candidate: Hmm… maybe like a quick way to jot down notes.\nContext: Hmm… maybe like a quick way to jot down notes.", "labels": "requirement"}
+{"text": "Candidate: super fast\nContext: Like, super fast, no forms, just type or even voice.", "labels": "requirement"}
+{"text": "Candidate: just type or even voice\nContext: Like, super fast, no forms, just type or even voice.", "labels": "requirement"}
+{"text": "Candidate: Sometimes I'm in the middle of something and just need to capture a thought\nContext: Sometimes I'm in the middle of something and just need to capture a thought.", "labels": "not_requirement"}
+{"text": "Candidate: Sometimes I'm in the middle of something and just need to capture a thought.\nContext: Sometimes I'm in the middle of something and just need to capture a thought.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, but then later I should be able to… organize it\nContext: Yeah, but then later I should be able to… organize it.", "labels": "requirement"}
+{"text": "Candidate: but then later I should be able to… organize it\nContext: Yeah, but then later I should be able to… organize it.", "labels": "requirement"}
+{"text": "Candidate: Yeah, but then later I should be able to… organize it.\nContext: Yeah, but then later I should be able to… organize it.", "labels": "requirement"}
+{"text": "Candidate: Or the system could suggest where it belongs\nContext: Or the system could suggest where it belongs.", "labels": "requirement"}
+{"text": "Candidate: Or the system could suggest where it belongs.\nContext: Or the system could suggest where it belongs.", "labels": "requirement"}
+{"text": "Candidate: Yeah—if it works well\nContext: Yeah—if it works well.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah—if it works well.\nContext: Yeah—if it works well.", "labels": "not_requirement"}
+{"text": "Candidate: If it guesses wrong all the time\nContext: If it guesses wrong all the time, I'll just ignore it.", "labels": "not_requirement"}
+{"text": "Candidate: If it guesses wrong all the time, I'll just ignore it\nContext: If it guesses wrong all the time, I'll just ignore it.", "labels": "not_requirement"}
+{"text": "Candidate: I'll just ignore it\nContext: If it guesses wrong all the time, I'll just ignore it.", "labels": "not_requirement"}
+{"text": "Candidate: If it guesses wrong all the time, I'll just ignore it.\nContext: If it guesses wrong all the time, I'll just ignore it.", "labels": "not_requirement"}
+{"text": "Candidate: should the system store full property details?\\nParticipant: Well, yeah\nContext: should the system store full property details?\\nParticipant: Well, yeah", "labels": "requirement"}
+{"text": "Candidate: I don't want to re-enter everything that's already in MLS. If it could just… sync, that'd be ideal\nContext: I don't want to re-enter everything that's already in MLS. If it could just… sync, that'd be ideal", "labels": "requirement"}
+{"text": "Candidate: integration with MLS APIs?\\nParticipant: If that's what it's called, sure.\nContext: integration with MLS APIs?\\nParticipant: If that's what it's called, sure.", "labels": "requirement"}
+{"text": "Candidate: but I don't want to re-enter everything that's already in MLS\nContext: Well, yeah, but I don't want to re-enter everything that's already in MLS.", "labels": "requirement"}
+{"text": "Candidate: If it could just… sync, that'd be ideal\nContext: If it could just… sync, that'd be ideal.", "labels": "requirement"}
+{"text": "Candidate: If it could just… sync\nContext: If it could just… sync, that'd be ideal.", "labels": "requirement"}
+{"text": "Candidate: If it could just… sync, that'd be ideal.\nContext: If it could just… sync, that'd be ideal.", "labels": "requirement"}
+{"text": "Candidate: If that's what it's called, sure\nContext: If that's what it's called, sure.", "labels": "requirement"}
+{"text": "Candidate: If that's what it's called, sure.\nContext: If that's what it's called, sure.", "labels": "requirement"}
+{"text": "Candidate: strong security with minimal friction\nContext: strong security with minimal friction", "labels": "requirement"}
+{"text": "Candidate: Yeah, that has to be secure\nContext: Yeah, that has to be secure.", "labels": "not_requirement"}
+{"text": "Candidate: that has to be secure\nContext: Yeah, that has to be secure.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, that has to be secure.\nContext: Yeah, that has to be secure.", "labels": "not_requirement"}
+{"text": "Candidate: I don't want my data leaking\nContext: Like, I don't want my data leaking.", "labels": "not_requirement"}
+{"text": "Candidate: Like, I don't want my data leaking\nContext: Like, I don't want my data leaking.", "labels": "not_requirement"}
+{"text": "Candidate: Like, I don't want my data leaking.\nContext: Like, I don't want my data leaking.", "labels": "not_requirement"}
+{"text": "Candidate: But also, don't make it too complicated—like, if I have to do five verification steps, it's annoying\nContext: But also, don't make it too complicated—like, if I have to do five verification steps, it's annoying.", "labels": "not_requirement"}
+{"text": "Candidate: if I have to do five verification steps\nContext: But also, don't make it too complicated—like, if I have to do five verification steps, it's annoying.", "labels": "not_requirement"}
+{"text": "Candidate: don't make it too complicated—like\nContext: But also, don't make it too complicated—like, if I have to do five verification steps, it's annoying.", "labels": "not_requirement"}
+{"text": "Candidate: But also, don't make it too complicated—like, if I have to do five verification steps, it's annoying.\nContext: But also, don't make it too complicated—like, if I have to do five verification steps, it's annoying.", "labels": "not_requirement"}
+{"text": "Candidate: Maybe like… verify when needed, not every time\nContext: Maybe like… verify when needed, not every time.", "labels": "not_requirement"}
+{"text": "Candidate: Maybe like… verify when needed\nContext: Maybe like… verify when needed, not every time.", "labels": "not_requirement"}
+{"text": "Candidate: Maybe like… verify when needed, not every time.\nContext: Maybe like… verify when needed, not every time.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, I guess that's what you'd call it\nContext: Yeah, I guess that's what you'd call it.", "labels": "not_requirement"}
+{"text": "Candidate: I guess that's what you'd call it\nContext: Yeah, I guess that's what you'd call it.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, I guess that's what you'd call it.\nContext: Yeah, I guess that's what you'd call it.", "labels": "not_requirement"}
+{"text": "Candidate: It should be intuitive\nContext: It should be intuitive", "labels": "requirement"}
+{"text": "Candidate: training time needs to be minimal—ideally under an hour\nContext: training time needs to be minimal—ideally under an hour", "labels": "requirement"}
+{"text": "Candidate: The UI should reflect the actual floor layout visually\nContext: The UI should reflect the actual floor layout visually", "labels": "requirement"}
+{"text": "Candidate: it should help balance server load\nContext: it should help balance server load", "labels": "requirement"}
+{"text": "Candidate: alerts would be great—like, \"Table 12 has been waiting 10 minutes for service.\"\nContext: alerts would be great—like, \"Table 12 has been waiting 10 minutes for service.\"", "labels": "requirement"}
+{"text": "Candidate: It should be intuitive, first of all\nContext: It should be intuitive, first of all.", "labels": "requirement"}
+{"text": "Candidate: It should be intuitive\nContext: It should be intuitive, first of all.", "labels": "requirement"}
+{"text": "Candidate: It should be intuitive, first of all.\nContext: It should be intuitive, first of all.", "labels": "requirement"}
+{"text": "Candidate: We have high staff turnover, so training time needs to be minimal—ideally under an hour\nContext: We have high staff turnover, so training time needs to be minimal—ideally under an hour.", "labels": "requirement"}
+{"text": "Candidate: We have high staff turnover\nContext: We have high staff turnover, so training time needs to be minimal—ideally under an hour.", "labels": "not_requirement"}
+{"text": "Candidate: so training time needs to be minimal—ideally under an hour\nContext: We have high staff turnover, so training time needs to be minimal—ideally under an hour.", "labels": "requirement"}
+{"text": "Candidate: We have high staff turnover, so training time needs to be minimal—ideally under an hour.\nContext: We have high staff turnover, so training time needs to be minimal—ideally under an hour.", "labels": "requirement"}
+{"text": "Candidate: The UI should reflect the actual floor layout visually, not just a list of tables\nContext: The UI should reflect the actual floor layout visually, not just a list of tables.", "labels": "requirement"}
+{"text": "Candidate: not just a list of tables\nContext: The UI should reflect the actual floor layout visually, not just a list of tables.", "labels": "not_requirement"}
+{"text": "Candidate: The UI should reflect the actual floor layout visually\nContext: The UI should reflect the actual floor layout visually, not just a list of tables.", "labels": "requirement"}
+{"text": "Candidate: The UI should reflect the actual floor layout visually, not just a list of tables.\nContext: The UI should reflect the actual floor layout visually, not just a list of tables.", "labels": "requirement"}
+{"text": "Candidate: don't seat all new guests in one section just because those tables are free\nContext: And it should help balance server load—like, don't seat all new guests in one section just because those tables are free.", "labels": "not_requirement"}
+{"text": "Candidate: And it should help balance server load—like\nContext: And it should help balance server load—like, don't seat all new guests in one section just because those tables are free.", "labels": "requirement"}
+{"text": "Candidate: And it should help balance server load—like, don't seat all new guests in one section just because those tables are free\nContext: And it should help balance server load—like, don't seat all new guests in one section just because those tables are free.", "labels": "requirement"}
+{"text": "Candidate: And it should help balance server load—like, don't seat all new guests in one section just because those tables are free.\nContext: And it should help balance server load—like, don't seat all new guests in one section just because those tables are free.", "labels": "requirement"}
+{"text": "Candidate: alerts would be great—like\nContext: Also, alerts would be great—like, \"Table 12 has been waiting 10 minutes for service.\" That kind of thing improves service quality.", "labels": "requirement"}
+{"text": "Candidate: \"Table 12 has been waiting 10 minutes for service.\" That kind of thing improves service quality\nContext: Also, alerts would be great—like, \"Table 12 has been waiting 10 minutes for service.\" That kind of thing improves service quality.", "labels": "requirement"}
+{"text": "Candidate: Also, alerts would be great—like, \"Table 12 has been waiting 10 minutes for service.\" That kind of thing improves service quality\nContext: Also, alerts would be great—like, \"Table 12 has been waiting 10 minutes for service.\" That kind of thing improves service quality.", "labels": "requirement"}
+{"text": "Candidate: Also, alerts would be great—like, \"Table 12 has been waiting 10 minutes for service.\" That kind of thing improves service quality.\nContext: Also, alerts would be great—like, \"Table 12 has been waiting 10 minutes for service.\" That kind of thing improves service quality.", "labels": "requirement"}
+{"text": "Candidate: spreadsheets, timelines, you know, like Google Sheets, and then ticketing is handled separately on… well, depends on the event. Sometimes Eventbrite, sometimes something more niche. It would be nice if all of that just… lived in one place\nContext: spreadsheets, timelines, you know, like Google Sheets, and then ticketing is handled separately on… well, depends on the event. Sometimes Eventbrite, sometimes something more niche. It would be nice if all of that just… lived in one place", "labels": "requirement"}
+{"text": "Candidate: every event is different. A corporate conference is nothing like a music festival, so… I guess it should adapt\nContext: every event is different. A corporate conference is nothing like a music festival, so… I guess it should adapt", "labels": "requirement"}
+{"text": "Candidate: Or at least not force us into one workflow\nContext: Or at least not force us into one workflow", "labels": "requirement"}
+{"text": "Candidate: Hmm, yeah… it's a bit of a mix\nContext: Hmm, yeah… it's a bit of a mix.", "labels": "not_requirement"}
+{"text": "Candidate: yeah… it's a bit of a mix\nContext: Hmm, yeah… it's a bit of a mix.", "labels": "not_requirement"}
+{"text": "Candidate: Hmm, yeah… it's a bit of a mix.\nContext: Hmm, yeah… it's a bit of a mix.", "labels": "not_requirement"}
+{"text": "Candidate: and then ticketing is handled separately on… well\nContext: We usually start with spreadsheets, timelines, you know, like Google Sheets, and then ticketing is handled separately on… well, depends on the event.", "labels": "requirement"}
+{"text": "Candidate: depends on the event\nContext: We usually start with spreadsheets, timelines, you know, like Google Sheets, and then ticketing is handled separately on… well, depends on the event.", "labels": "requirement"}
+{"text": "Candidate: We usually start with spreadsheets\nContext: We usually start with spreadsheets, timelines, you know, like Google Sheets, and then ticketing is handled separately on… well, depends on the event.", "labels": "not_requirement"}
+{"text": "Candidate: then ticketing is handled separately on… well\nContext: We usually start with spreadsheets, timelines, you know, like Google Sheets, and then ticketing is handled separately on… well, depends on the event.", "labels": "requirement"}
+{"text": "Candidate: We usually start with spreadsheets, timelines, you know, like Google Sheets, and then ticketing is handled separately on… well, depends on the event\nContext: We usually start with spreadsheets, timelines, you know, like Google Sheets, and then ticketing is handled separately on… well, depends on the event.", "labels": "requirement"}
+{"text": "Candidate: We usually start with spreadsheets, timelines, you know, like Google Sheets, and then ticketing is handled separately on… well, depends on the event.\nContext: We usually start with spreadsheets, timelines, you know, like Google Sheets, and then ticketing is handled separately on… well, depends on the event.", "labels": "requirement"}
+{"text": "Candidate: Sometimes Eventbrite, sometimes something more niche\nContext: Sometimes Eventbrite, sometimes something more niche.", "labels": "requirement"}
+{"text": "Candidate: sometimes something more niche\nContext: Sometimes Eventbrite, sometimes something more niche.", "labels": "requirement"}
+{"text": "Candidate: Sometimes Eventbrite, sometimes something more niche.\nContext: Sometimes Eventbrite, sometimes something more niche.", "labels": "requirement"}
+{"text": "Candidate: It would be nice if all of that just… lived in one place\nContext: It would be nice if all of that just… lived in one place, I guess, because right now things fall through the cracks.", "labels": "requirement"}
+{"text": "Candidate: It would be nice if all of that just… lived in one place, I guess, because right now things fall through the cracks\nContext: It would be nice if all of that just… lived in one place, I guess, because right now things fall through the cracks.", "labels": "requirement"}
+{"text": "Candidate: because right now things fall through the cracks\nContext: It would be nice if all of that just… lived in one place, I guess, because right now things fall through the cracks.", "labels": "not_requirement"}
+{"text": "Candidate: It would be nice if all of that just… lived in one place, I guess, because right now things fall through the cracks.\nContext: It would be nice if all of that just… lived in one place, I guess, because right now things fall through the cracks.", "labels": "requirement"}
+{"text": "Candidate: but not too rigid\nContext: Yeah, but not too rigid.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, but not too rigid\nContext: Yeah, but not too rigid.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, but not too rigid.\nContext: Yeah, but not too rigid.", "labels": "not_requirement"}
+{"text": "Candidate: every event is different\nContext: Like, every event is different.", "labels": "requirement"}
+{"text": "Candidate: A corporate conference is nothing like a music festival\nContext: A corporate conference is nothing like a music festival, so… I guess it should adapt?", "labels": "requirement"}
+{"text": "Candidate: A corporate conference is nothing like a music festival, so… I guess it should adapt?\nContext: A corporate conference is nothing like a music festival, so… I guess it should adapt?", "labels": "requirement"}
+{"text": "Candidate: so… I guess it should adapt?\nContext: A corporate conference is nothing like a music festival, so… I guess it should adapt?", "labels": "requirement"}
+{"text": "Candidate: Or at least not force us into one workflow\nContext: Or at least not force us into one workflow.", "labels": "requirement"}
+{"text": "Candidate: Or at least not force us into one workflow.\nContext: Or at least not force us into one workflow.", "labels": "requirement"}
+{"text": "Candidate: Should it support e-signatures?\\nParticipant: That'd be amazing\nContext: Should it support e-signatures?\\nParticipant: That'd be amazing", "labels": "requirement"}
+{"text": "Candidate: it has to be reliable\nContext: it has to be reliable", "labels": "requirement"}
+{"text": "Candidate: not losing documents. If I lose a signed contract because of a bug—that's… that's a disaster\nContext: not losing documents. If I lose a signed contract because of a bug—that's… that's a disaster", "labels": "requirement"}
+{"text": "Candidate: But also… those systems can be slow or glitchy\nContext: But also… those systems can be slow or glitchy.", "labels": "not_requirement"}
+{"text": "Candidate: But also… those systems can be slow or glitchy.\nContext: But also… those systems can be slow or glitchy.", "labels": "not_requirement"}
+{"text": "Candidate: So if you do that\nContext: So if you do that, it has to be reliable.", "labels": "not_requirement"}
+{"text": "Candidate: So if you do that, it has to be reliable\nContext: So if you do that, it has to be reliable.", "labels": "requirement"}
+{"text": "Candidate: it has to be reliable\nContext: So if you do that, it has to be reliable.", "labels": "requirement"}
+{"text": "Candidate: So if you do that, it has to be reliable.\nContext: So if you do that, it has to be reliable.", "labels": "requirement"}
+{"text": "Candidate: Both uptime and like\nContext: Both uptime and like, not losing documents.", "labels": "not_requirement"}
+{"text": "Candidate: Both uptime and like, not losing documents\nContext: Both uptime and like, not losing documents.", "labels": "not_requirement"}
+{"text": "Candidate: Both uptime and like, not losing documents.\nContext: Both uptime and like, not losing documents.", "labels": "not_requirement"}
+{"text": "Candidate: If I lose a signed contract because of a bug—that's… that's a disaster\nContext: If I lose a signed contract because of a bug—that's… that's a disaster.", "labels": "requirement"}
+{"text": "Candidate: If I lose a signed contract because of a bug—that's… that's a disaster.\nContext: If I lose a signed contract because of a bug—that's… that's a disaster.", "labels": "requirement"}
+{"text": "Candidate: juggling calendars, texting clients, calling owners… If the system could coordinate that\nContext: juggling calendars, texting clients, calling owners… If the system could coordinate that", "labels": "requirement"}
+{"text": "Candidate: show availability\nContext: show availability", "labels": "requirement"}
+{"text": "Candidate: let clients pick slots\nContext: let clients pick slots", "labels": "requirement"}
+{"text": "Candidate: approval workflow for bookings?\\nParticipant: Yeah, exactly\nContext: approval workflow for bookings?\\nParticipant: Yeah, exactly", "labels": "requirement"}
+{"text": "Candidate: I don't want clients just booking anytime without me approving it\nContext: I don't want clients just booking anytime without me approving it", "labels": "requirement"}
+{"text": "Candidate: that's a mess right now\nContext: Oh yeah, that's a mess right now.", "labels": "not_requirement"}
+{"text": "Candidate: Oh yeah, that's a mess right now\nContext: Oh yeah, that's a mess right now.", "labels": "not_requirement"}
+{"text": "Candidate: Oh yeah, that's a mess right now.\nContext: Oh yeah, that's a mess right now.", "labels": "not_requirement"}
+{"text": "Candidate: calling owners… If the system could coordinate that—like\nContext: I'm juggling calendars, texting clients, calling owners… If the system could coordinate that—like, show availability and let clients pick slots—that'd save time.", "labels": "requirement"}
+{"text": "Candidate: but… I still want control\nContext: Sort of, but… I still want control.", "labels": "not_requirement"}
+{"text": "Candidate: Sort of, but… I still want control\nContext: Sort of, but… I still want control.", "labels": "not_requirement"}
+{"text": "Candidate: Sort of, but… I still want control.\nContext: Sort of, but… I still want control.", "labels": "not_requirement"}
+{"text": "Candidate: I don't want clients just booking anytime without me approving it\nContext: I don't want clients just booking anytime without me approving it.", "labels": "requirement"}
+{"text": "Candidate: I don't want clients just booking anytime without me approving it.\nContext: I don't want clients just booking anytime without me approving it.", "labels": "requirement"}
+{"text": "Candidate: that's what I meant\nContext: See, that's what I meant.", "labels": "not_requirement"}
+{"text": "Candidate: See, that's what I meant\nContext: See, that's what I meant.", "labels": "not_requirement"}
+{"text": "Candidate: See, that's what I meant.\nContext: See, that's what I meant.", "labels": "not_requirement"}
+{"text": "Candidate: the system should log all communications automatically?\\nParticipant: Automatically would be great\nContext: the system should log all communications automatically?\\nParticipant: Automatically would be great", "labels": "requirement"}
+{"text": "Candidate: also not creepy, you know? Like I don't want clients thinking I'm tracking every word they say\nContext: also not creepy, you know? Like I don't want clients thinking I'm tracking every word they say", "labels": "requirement"}
+{"text": "Candidate: maybe optional logging?\\nParticipant: Yeah\nContext: maybe optional logging?\\nParticipant: Yeah", "labels": "requirement"}
+{"text": "Candidate: summaries\nContext: summaries", "labels": "requirement"}
+{"text": "Candidate: reminders—\"you haven't contacted this client in two weeks,\"\nContext: reminders—\"you haven't contacted this client in two weeks,\"", "labels": "requirement"}
+{"text": "Candidate: Automatically would be great\nContext: Automatically would be great, but… also not creepy, you know?", "labels": "requirement"}
+{"text": "Candidate: but… also not creepy\nContext: Automatically would be great, but… also not creepy, you know?", "labels": "requirement"}
+{"text": "Candidate: Automatically would be great, but… also not creepy, you know?\nContext: Automatically would be great, but… also not creepy, you know?", "labels": "not_requirement"}
+{"text": "Candidate: Like I don't want clients thinking I'm tracking every word they say\nContext: Like I don't want clients thinking I'm tracking every word they say.", "labels": "requirement"}
+{"text": "Candidate: Like I don't want clients thinking I'm tracking every word they say.\nContext: Like I don't want clients thinking I'm tracking every word they say.", "labels": "requirement"}
+{"text": "Candidate: Yeah, or like summaries\nContext: Yeah, or like summaries.", "labels": "requirement"}
+{"text": "Candidate: Yeah, or like summaries.\nContext: Yeah, or like summaries.", "labels": "requirement"}
+{"text": "Candidate: Or reminders—\"you haven't contacted this client in two weeks,\" that kind of thing\nContext: Or reminders—\"you haven't contacted this client in two weeks,\" that kind of thing.", "labels": "requirement"}
+{"text": "Candidate: Or reminders—\"you haven't contacted this client in two weeks,\" that kind of thing.\nContext: Or reminders—\"you haven't contacted this client in two weeks,\" that kind of thing.", "labels": "requirement"}
+{"text": "Candidate: Boarding passes should always be accessible. Even offline\nContext: Boarding passes should always be accessible. Even offline", "labels": "requirement"}
+{"text": "Candidate: offline access for critical data?\\nParticipant: Yeah\nContext: offline access for critical data?\\nParticipant: Yeah", "labels": "requirement"}
+{"text": "Candidate: Boarding passes should always be accessible\nContext: Boarding passes should always be accessible.", "labels": "requirement"}
+{"text": "Candidate: Boarding passes should always be accessible.\nContext: Boarding passes should always be accessible.", "labels": "requirement"}
+{"text": "Candidate: I've been in airports with no signal\nContext: I've been in airports with no signal, and that's stressful.", "labels": "not_requirement"}
+{"text": "Candidate: I've been in airports with no signal, and that's stressful\nContext: I've been in airports with no signal, and that's stressful.", "labels": "not_requirement"}
+{"text": "Candidate: I've been in airports with no signal, and that's stressful.\nContext: I've been in airports with no signal, and that's stressful.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, especially after check-in\nContext: Yeah, especially after check-in.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, especially after check-in.\nContext: Yeah, especially after check-in.", "labels": "not_requirement"}
+{"text": "Candidate: mobile optimization is important?\\nParticipant: More than desktop\nContext: mobile optimization is important?\\nParticipant: More than desktop", "labels": "requirement"}
+{"text": "Candidate: More than desktop, honestly\nContext: More than desktop, honestly.", "labels": "requirement"}
+{"text": "Candidate: More than desktop, honestly.\nContext: More than desktop, honestly.", "labels": "requirement"}
+{"text": "Candidate: I barely sit at a desk\nContext: I barely sit at a desk.", "labels": "not_requirement"}
+{"text": "Candidate: I barely sit at a desk.\nContext: I barely sit at a desk.", "labels": "not_requirement"}
+{"text": "Candidate: And how should the search experience feel?\\nParticipant: Intuitive, I guess\nContext: And how should the search experience feel?\\nParticipant: Intuitive, I guess", "labels": "requirement"}
+{"text": "Candidate: I want advanced options, like multi-city or flexible dates\nContext: I want advanced options, like multi-city or flexible dates", "labels": "requirement"}
+{"text": "Candidate: both simple and advanced modes?\\nParticipant: Yeah\nContext: both simple and advanced modes?\\nParticipant: Yeah", "labels": "requirement"}
+{"text": "Candidate: hide the complex stuff unless I ask for it\nContext: hide the complex stuff unless I ask for it", "labels": "requirement"}
+{"text": "Candidate: I shouldn't have to think about what to click\nContext: Like, I shouldn't have to think about what to click.", "labels": "not_requirement"}
+{"text": "Candidate: Like, I shouldn't have to think about what to click\nContext: Like, I shouldn't have to think about what to click.", "labels": "not_requirement"}
+{"text": "Candidate: Like, I shouldn't have to think about what to click.\nContext: Like, I shouldn't have to think about what to click.", "labels": "not_requirement"}
+{"text": "Candidate: passengers—it should just… flow\nContext: Dates, destinations, passengers—it should just… flow.", "labels": "not_requirement"}
+{"text": "Candidate: Dates, destinations, passengers—it should just… flow\nContext: Dates, destinations, passengers—it should just… flow.", "labels": "not_requirement"}
+{"text": "Candidate: Dates, destinations, passengers—it should just… flow.\nContext: Dates, destinations, passengers—it should just… flow.", "labels": "not_requirement"}
+{"text": "Candidate: But also, sometimes I want advanced options, like multi-city or flexible dates\nContext: But also, sometimes I want advanced options, like multi-city or flexible dates.", "labels": "requirement"}
+{"text": "Candidate: like multi-city or flexible dates\nContext: But also, sometimes I want advanced options, like multi-city or flexible dates.", "labels": "requirement"}
+{"text": "Candidate: sometimes I want advanced options\nContext: But also, sometimes I want advanced options, like multi-city or flexible dates.", "labels": "requirement"}
+{"text": "Candidate: But also, sometimes I want advanced options, like multi-city or flexible dates.\nContext: But also, sometimes I want advanced options, like multi-city or flexible dates.", "labels": "requirement"}
+{"text": "Candidate: but don't overwhelm me with options upfront\nContext: Yeah, but don't overwhelm me with options upfront.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, but don't overwhelm me with options upfront\nContext: Yeah, but don't overwhelm me with options upfront.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, but don't overwhelm me with options upfront.\nContext: Yeah, but don't overwhelm me with options upfront.", "labels": "not_requirement"}
+{"text": "Candidate: Maybe hide the complex stuff unless I ask for it\nContext: Maybe hide the complex stuff unless I ask for it.", "labels": "requirement"}
+{"text": "Candidate: Maybe hide the complex stuff unless I ask for it.\nContext: Maybe hide the complex stuff unless I ask for it.", "labels": "requirement"}
+{"text": "Candidate: Too simple is limiting, too complex is frustrating\nContext: Too simple is limiting, too complex is frustrating.", "labels": "not_requirement"}
+{"text": "Candidate: Too simple is limiting\nContext: Too simple is limiting, too complex is frustrating.", "labels": "not_requirement"}
+{"text": "Candidate: too complex is frustrating\nContext: Too simple is limiting, too complex is frustrating.", "labels": "not_requirement"}
+{"text": "Candidate: Too simple is limiting, too complex is frustrating.\nContext: Too simple is limiting, too complex is frustrating.", "labels": "not_requirement"}
+{"text": "Candidate: I just want it to be fast\nContext: I just want it to be fast", "labels": "requirement"}
+{"text": "Candidate: I don't want to click through ten pages just to see prices\nContext: I don't want to click through ten pages just to see prices", "labels": "requirement"}
+{"text": "Candidate: I need correct info\nContext: I need correct info", "labels": "requirement"}
+{"text": "Candidate: I'd rather see something quickly and refine later. Like, show me rough options fast\nContext: I'd rather see something quickly and refine later. Like, show me rough options fast", "labels": "requirement"}
+{"text": "Candidate: then let me filter\nContext: then let me filter", "labels": "requirement"}
+{"text": "Candidate: when I actually book, it has to be precise—like prices, baggage\nContext: when I actually book, it has to be precise—like prices, baggage", "labels": "requirement"}
+{"text": "Candidate: Uh, yeah… usually on my phone, sometimes laptop if it's a long trip\nContext: Uh, yeah… usually on my phone, sometimes laptop if it's a long trip.", "labels": "not_requirement"}
+{"text": "Candidate: yeah… usually on my phone\nContext: Uh, yeah… usually on my phone, sometimes laptop if it's a long trip.", "labels": "not_requirement"}
+{"text": "Candidate: sometimes laptop if it's a long trip\nContext: Uh, yeah… usually on my phone, sometimes laptop if it's a long trip.", "labels": "not_requirement"}
+{"text": "Candidate: Uh, yeah… usually on my phone, sometimes laptop if it's a long trip.\nContext: Uh, yeah… usually on my phone, sometimes laptop if it's a long trip.", "labels": "not_requirement"}
+{"text": "Candidate: I just want it to be fast\nContext: I just want it to be fast, honestly.", "labels": "requirement"}
+{"text": "Candidate: I just want it to be fast, honestly\nContext: I just want it to be fast, honestly.", "labels": "requirement"}
+{"text": "Candidate: I just want it to be fast, honestly.\nContext: I just want it to be fast, honestly.", "labels": "requirement"}
+{"text": "Candidate: I don't want to click through ten pages just to see prices\nContext: Like, I don't want to click through ten pages just to see prices.", "labels": "requirement"}
+{"text": "Candidate: Like, I don't want to click through ten pages just to see prices\nContext: Like, I don't want to click through ten pages just to see prices.", "labels": "requirement"}
+{"text": "Candidate: Like, I don't want to click through ten pages just to see prices.\nContext: Like, I don't want to click through ten pages just to see prices.", "labels": "requirement"}
+{"text": "Candidate: I just… try another site\nContext: If it takes too long, I just… try another site.", "labels": "not_requirement"}
+{"text": "Candidate: If it takes too long\nContext: If it takes too long, I just… try another site.", "labels": "not_requirement"}
+{"text": "Candidate: If it takes too long, I just… try another site\nContext: If it takes too long, I just… try another site.", "labels": "not_requirement"}
+{"text": "Candidate: If it takes too long, I just… try another site.\nContext: If it takes too long, I just… try another site.", "labels": "not_requirement"}
+{"text": "Candidate: I mean—yeah, obviously I need correct info, but… I'd rather see something quickly and refine later\nContext: I mean—yeah, obviously I need correct info, but… I'd rather see something quickly and refine later.", "labels": "requirement"}
+{"text": "Candidate: obviously I need correct info\nContext: I mean—yeah, obviously I need correct info, but… I'd rather see something quickly and refine later.", "labels": "requirement"}
+{"text": "Candidate: but… I'd rather see something quickly and refine later\nContext: I mean—yeah, obviously I need correct info, but… I'd rather see something quickly and refine later.", "labels": "requirement"}
+{"text": "Candidate: I mean—yeah, obviously I need correct info, but… I'd rather see something quickly and refine later.\nContext: I mean—yeah, obviously I need correct info, but… I'd rather see something quickly and refine later.", "labels": "requirement"}
+{"text": "Candidate: then let me filter\nContext: Like, show me rough options fast, then let me filter.", "labels": "requirement"}
+{"text": "Candidate: show me rough options fast\nContext: Like, show me rough options fast, then let me filter.", "labels": "requirement"}
+{"text": "Candidate: If it waits to load everything perfectly\nContext: If it waits to load everything perfectly, it feels slow.", "labels": "not_requirement"}
+{"text": "Candidate: If it waits to load everything perfectly, it feels slow\nContext: If it waits to load everything perfectly, it feels slow.", "labels": "not_requirement"}
+{"text": "Candidate: If it waits to load everything perfectly, it feels slow.\nContext: If it waits to load everything perfectly, it feels slow.", "labels": "not_requirement"}
+{"text": "Candidate: But then, when I actually book, it has to be precise—like prices, baggage, all that\nContext: But then, when I actually book, it has to be precise—like prices, baggage, all that.", "labels": "requirement"}
+{"text": "Candidate: when I actually book\nContext: But then, when I actually book, it has to be precise—like prices, baggage, all that.", "labels": "requirement"}
+{"text": "Candidate: it has to be precise—like prices\nContext: But then, when I actually book, it has to be precise—like prices, baggage, all that.", "labels": "requirement"}
+{"text": "Candidate: But then, when I actually book, it has to be precise—like prices, baggage, all that.\nContext: But then, when I actually book, it has to be precise—like prices, baggage, all that.", "labels": "requirement"}
+{"text": "Candidate: I've had cases where the price changes at checkout and that's… really annoying\nContext: I've had cases where the price changes at checkout and that's… really annoying.", "labels": "not_requirement"}
+{"text": "Candidate: I've had cases where the price changes at checkout and that's… really annoying.\nContext: I've had cases where the price changes at checkout and that's… really annoying.", "labels": "not_requirement"}
+{"text": "Candidate: I should see exactly how much I owe and why\nContext: I should see exactly how much I owe and why", "labels": "requirement"}
+{"text": "Candidate: don't block my account immediately for a small fine\nContext: don't block my account immediately for a small fine", "labels": "requirement"}
+{"text": "Candidate: there has to be enforcement, otherwise people just don't return books\nContext: there has to be enforcement, otherwise people just don't return books", "labels": "requirement"}
+{"text": "Candidate: I should see exactly how much I owe and why\nContext: I should see exactly how much I owe and why.", "labels": "requirement"}
+{"text": "Candidate: I should see exactly how much I owe and why.\nContext: I should see exactly how much I owe and why.", "labels": "requirement"}
+{"text": "Candidate: But… it shouldn't be too aggressive—like, don't block my account immediately for a small fine\nContext: But… it shouldn't be too aggressive—like, don't block my account immediately for a small fine.", "labels": "requirement"}
+{"text": "Candidate: don't block my account immediately for a small fine\nContext: But… it shouldn't be too aggressive—like, don't block my account immediately for a small fine.", "labels": "requirement"}
+{"text": "Candidate: But… it shouldn't be too aggressive—like\nContext: But… it shouldn't be too aggressive—like, don't block my account immediately for a small fine.", "labels": "not_requirement"}
+{"text": "Candidate: But… it shouldn't be too aggressive—like, don't block my account immediately for a small fine.\nContext: But… it shouldn't be too aggressive—like, don't block my account immediately for a small fine.", "labels": "requirement"}
+{"text": "Candidate: otherwise people just don't return books\nContext: At the same time, there has to be enforcement, otherwise people just don't return books.", "labels": "requirement"}
+{"text": "Candidate: At the same time\nContext: At the same time, there has to be enforcement, otherwise people just don't return books.", "labels": "not_requirement"}
+{"text": "Candidate: there has to be enforcement\nContext: At the same time, there has to be enforcement, otherwise people just don't return books.", "labels": "requirement"}
+{"text": "Candidate: At the same time, there has to be enforcement, otherwise people just don't return books\nContext: At the same time, there has to be enforcement, otherwise people just don't return books.", "labels": "requirement"}
+{"text": "Candidate: At the same time, there has to be enforcement, otherwise people just don't return books.\nContext: At the same time, there has to be enforcement, otherwise people just don't return books.", "labels": "requirement"}
+{"text": "Candidate: So yeah, a balance\nContext: So yeah, a balance.", "labels": "not_requirement"}
+{"text": "Candidate: So yeah, a balance.\nContext: So yeah, a balance.", "labels": "not_requirement"}
+{"text": "Candidate: follow-up reminders. Should those be customizable?\\nParticipant: Ideally, yeah\nContext: follow-up reminders. Should those be customizable?\\nParticipant: Ideally, yeah", "labels": "requirement"}
+{"text": "Candidate: but not too complicated\nContext: but not too complicated", "labels": "requirement"}
+{"text": "Candidate: Ideally, yeah, but not too complicated\nContext: Ideally, yeah, but not too complicated.", "labels": "requirement"}
+{"text": "Candidate: but not too complicated\nContext: Ideally, yeah, but not too complicated.", "labels": "requirement"}
+{"text": "Candidate: Ideally, yeah, but not too complicated.\nContext: Ideally, yeah, but not too complicated.", "labels": "requirement"}
+{"text": "Candidate: If I have to configure ten settings just to get a reminder\nContext: If I have to configure ten settings just to get a reminder, I won't use it.", "labels": "not_requirement"}
+{"text": "Candidate: If I have to configure ten settings just to get a reminder, I won't use it\nContext: If I have to configure ten settings just to get a reminder, I won't use it.", "labels": "not_requirement"}
+{"text": "Candidate: I won't use it\nContext: If I have to configure ten settings just to get a reminder, I won't use it.", "labels": "not_requirement"}
+{"text": "Candidate: If I have to configure ten settings just to get a reminder, I won't use it.\nContext: If I have to configure ten settings just to get a reminder, I won't use it.", "labels": "not_requirement"}
+{"text": "Candidate: If it takes more than a couple seconds to load, I'll just… not use it\nContext: If it takes more than a couple seconds to load, I'll just… not use it", "labels": "requirement"}
+{"text": "Candidate: I mean, I'm often on my phone, in the car, between meetings\nContext: I mean, I'm often on my phone, in the car, between meetings.", "labels": "not_requirement"}
+{"text": "Candidate: I'm often on my phone\nContext: I mean, I'm often on my phone, in the car, between meetings.", "labels": "not_requirement"}
+{"text": "Candidate: I mean, I'm often on my phone, in the car, between meetings.\nContext: I mean, I'm often on my phone, in the car, between meetings.", "labels": "not_requirement"}
+{"text": "Candidate: If it takes more than a couple seconds to load\nContext: If it takes more than a couple seconds to load, I'll just… not use it.", "labels": "requirement"}
+{"text": "Candidate: If it takes more than a couple seconds to load, I'll just… not use it\nContext: If it takes more than a couple seconds to load, I'll just… not use it.", "labels": "requirement"}
+{"text": "Candidate: I'll just… not use it\nContext: If it takes more than a couple seconds to load, I'll just… not use it.", "labels": "requirement"}
+{"text": "Candidate: If it takes more than a couple seconds to load, I'll just… not use it.\nContext: If it takes more than a couple seconds to load, I'll just… not use it.", "labels": "requirement"}
+{"text": "Candidate: customer data—names, phone numbers, sometimes emails. That needs to be stored securely\nContext: customer data—names, phone numbers, sometimes emails. That needs to be stored securely", "labels": "requirement"}
+{"text": "Candidate: comply with regulations like GDPR\nContext: comply with regulations like GDPR", "labels": "requirement"}
+{"text": "Candidate: access control—hosts shouldn't see financial data, managers should\nContext: access control—hosts shouldn't see financial data, managers should", "labels": "requirement"}
+{"text": "Candidate: the system needs to feel trustworthy\nContext: the system needs to feel trustworthy", "labels": "requirement"}
+{"text": "Candidate: We're handling customer data—names, phone numbers, sometimes emails\nContext: We're handling customer data—names, phone numbers, sometimes emails.", "labels": "requirement"}
+{"text": "Candidate: We're handling customer data—names\nContext: We're handling customer data—names, phone numbers, sometimes emails.", "labels": "not_requirement"}
+{"text": "Candidate: We're handling customer data—names, phone numbers, sometimes emails.\nContext: We're handling customer data—names, phone numbers, sometimes emails.", "labels": "requirement"}
+{"text": "Candidate: comply with regulations like GDPR\nContext: That needs to be stored securely, comply with regulations like GDPR.", "labels": "requirement"}
+{"text": "Candidate: That needs to be stored securely\nContext: That needs to be stored securely, comply with regulations like GDPR.", "labels": "requirement"}
+{"text": "Candidate: That needs to be stored securely, comply with regulations like GDPR\nContext: That needs to be stored securely, comply with regulations like GDPR.", "labels": "requirement"}
+{"text": "Candidate: That needs to be stored securely, comply with regulations like GDPR.\nContext: That needs to be stored securely, comply with regulations like GDPR.", "labels": "requirement"}
+{"text": "Candidate: Also, access control—hosts shouldn't see financial data, managers should\nContext: Also, access control—hosts shouldn't see financial data, managers should.", "labels": "requirement"}
+{"text": "Candidate: access control—hosts shouldn't see financial data\nContext: Also, access control—hosts shouldn't see financial data, managers should.", "labels": "requirement"}
+{"text": "Candidate: Also, access control—hosts shouldn't see financial data, managers should.\nContext: Also, access control—hosts shouldn't see financial data, managers should.", "labels": "requirement"}
+{"text": "Candidate: the system needs to feel trustworthy\nContext: And honestly, the system needs to feel trustworthy; if staff don't trust it, they'll just go back to paper.", "labels": "requirement"}
+{"text": "Candidate: And honestly, the system needs to feel trustworthy\nContext: And honestly, the system needs to feel trustworthy; if staff don't trust it, they'll just go back to paper.", "labels": "requirement"}
+{"text": "Candidate: if staff don't trust it\nContext: And honestly, the system needs to feel trustworthy; if staff don't trust it, they'll just go back to paper.", "labels": "not_requirement"}
+{"text": "Candidate: they'll just go back to paper\nContext: And honestly, the system needs to feel trustworthy; if staff don't trust it, they'll just go back to paper.", "labels": "not_requirement"}
+{"text": "Candidate: And honestly, the system needs to feel trustworthy; if staff don't trust it, they'll just go back to paper\nContext: And honestly, the system needs to feel trustworthy; if staff don't trust it, they'll just go back to paper.", "labels": "requirement"}
+{"text": "Candidate: if staff don't trust it, they'll just go back to paper\nContext: And honestly, the system needs to feel trustworthy; if staff don't trust it, they'll just go back to paper.", "labels": "not_requirement"}
+{"text": "Candidate: And honestly, the system needs to feel trustworthy; if staff don't trust it, they'll just go back to paper.\nContext: And honestly, the system needs to feel trustworthy; if staff don't trust it, they'll just go back to paper.", "labels": "requirement"}
+{"text": "Candidate: during ticket launches, especially for popular events, traffic spikes like crazy. The system should handle that without crashing\nContext: during ticket launches, especially for popular events, traffic spikes like crazy. The system should handle that without crashing", "labels": "requirement"}
+{"text": "Candidate: High scalability and reliability under load?\\nParticipant: Yeah\nContext: High scalability and reliability under load?\\nParticipant: Yeah", "labels": "requirement"}
+{"text": "Candidate: traffic spikes like crazy\nContext: Uh, during ticket launches, especially for popular events, traffic spikes like crazy.", "labels": "requirement"}
+{"text": "Candidate: especially for popular events\nContext: Uh, during ticket launches, especially for popular events, traffic spikes like crazy.", "labels": "requirement"}
+{"text": "Candidate: Uh, during ticket launches, especially for popular events, traffic spikes like crazy\nContext: Uh, during ticket launches, especially for popular events, traffic spikes like crazy.", "labels": "requirement"}
+{"text": "Candidate: Uh, during ticket launches, especially for popular events, traffic spikes like crazy.\nContext: Uh, during ticket launches, especially for popular events, traffic spikes like crazy.", "labels": "requirement"}
+{"text": "Candidate: The system should handle that without crashing\nContext: The system should handle that without crashing.", "labels": "requirement"}
+{"text": "Candidate: The system should handle that without crashing.\nContext: The system should handle that without crashing.", "labels": "requirement"}
+{"text": "Candidate: We've had situations where the site just… froze, and people got really frustrated\nContext: We've had situations where the site just… froze, and people got really frustrated.", "labels": "not_requirement"}
+{"text": "Candidate: We've had situations where the site just… froze\nContext: We've had situations where the site just… froze, and people got really frustrated.", "labels": "not_requirement"}
+{"text": "Candidate: and people got really frustrated\nContext: We've had situations where the site just… froze, and people got really frustrated.", "labels": "not_requirement"}
+{"text": "Candidate: We've had situations where the site just… froze, and people got really frustrated.\nContext: We've had situations where the site just… froze, and people got really frustrated.", "labels": "not_requirement"}
+{"text": "Candidate: So yeah, it should scale, I guess\nContext: So yeah, it should scale, I guess.", "labels": "not_requirement"}
+{"text": "Candidate: it should scale\nContext: So yeah, it should scale, I guess.", "labels": "not_requirement"}
+{"text": "Candidate: So yeah, it should scale, I guess.\nContext: So yeah, it should scale, I guess.", "labels": "not_requirement"}
+{"text": "Candidate: especially in the first few minutes of sales\nContext: Yeah, especially in the first few minutes of sales.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, especially in the first few minutes of sales\nContext: Yeah, especially in the first few minutes of sales.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, especially in the first few minutes of sales.\nContext: Yeah, especially in the first few minutes of sales.", "labels": "not_requirement"}
+{"text": "Candidate: It should be simple. Like, new staff should pick it up quickly\nContext: It should be simple. Like, new staff should pick it up quickly", "labels": "requirement"}
+{"text": "Candidate: it needs to handle complex scenarios\nContext: it needs to handle complex scenarios", "labels": "requirement"}
+{"text": "Candidate: Buying a ticket should feel… effortless\nContext: Buying a ticket should feel… effortless", "labels": "requirement"}
+{"text": "Candidate: mobile is huge\nContext: mobile is huge", "labels": "requirement"}
+{"text": "Candidate: most people book on their phones.\\nAnalyst: So mobile-first design?\\nParticipant: Yeah, definitely\nContext: most people book on their phones.\\nAnalyst: So mobile-first design?\\nParticipant: Yeah, definitely", "labels": "requirement"}
+{"text": "Candidate: It should be simple\nContext: It should be simple.", "labels": "requirement"}
+{"text": "Candidate: It should be simple.\nContext: It should be simple.", "labels": "requirement"}
+{"text": "Candidate: Like, new staff should pick it up quickly\nContext: Like, new staff should pick it up quickly.", "labels": "requirement"}
+{"text": "Candidate: new staff should pick it up quickly\nContext: Like, new staff should pick it up quickly.", "labels": "requirement"}
+{"text": "Candidate: Like, new staff should pick it up quickly.\nContext: Like, new staff should pick it up quickly.", "labels": "requirement"}
+{"text": "Candidate: We don't have time for long training sessions\nContext: We don't have time for long training sessions.", "labels": "not_requirement"}
+{"text": "Candidate: We don't have time for long training sessions.\nContext: We don't have time for long training sessions.", "labels": "not_requirement"}
+{"text": "Candidate: But at the same time\nContext: But at the same time, it needs to handle complex scenarios… which I know is kind of contradictory.", "labels": "not_requirement"}
+{"text": "Candidate: it needs to handle complex scenarios… which I know is kind of contradictory\nContext: But at the same time, it needs to handle complex scenarios… which I know is kind of contradictory.", "labels": "requirement"}
+{"text": "Candidate: But at the same time, it needs to handle complex scenarios… which I know is kind of contradictory\nContext: But at the same time, it needs to handle complex scenarios… which I know is kind of contradictory.", "labels": "requirement"}
+{"text": "Candidate: But at the same time, it needs to handle complex scenarios… which I know is kind of contradictory.\nContext: But at the same time, it needs to handle complex scenarios… which I know is kind of contradictory.", "labels": "requirement"}
+{"text": "Candidate: Oh, it should be very straightforward\nContext: Oh, it should be very straightforward.", "labels": "not_requirement"}
+{"text": "Candidate: it should be very straightforward\nContext: Oh, it should be very straightforward.", "labels": "requirement"}
+{"text": "Candidate: Oh, it should be very straightforward.\nContext: Oh, it should be very straightforward.", "labels": "not_requirement"}
+{"text": "Candidate: Buying a ticket should feel… effortless\nContext: Buying a ticket should feel… effortless.", "labels": "requirement"}
+{"text": "Candidate: Buying a ticket should feel… effortless.\nContext: Buying a ticket should feel… effortless.", "labels": "requirement"}
+{"text": "Candidate: If there are too many steps\nContext: If there are too many steps, people drop off.", "labels": "not_requirement"}
+{"text": "Candidate: If there are too many steps, people drop off\nContext: If there are too many steps, people drop off.", "labels": "not_requirement"}
+{"text": "Candidate: If there are too many steps, people drop off.\nContext: If there are too many steps, people drop off.", "labels": "not_requirement"}
+{"text": "Candidate: It should work perfectly on a small screen\nContext: It should work perfectly on a small screen", "labels": "requirement"}
+{"text": "Candidate: core things—search, book, check-in—should be identical\nContext: core things—search, book, check-in—should be identical", "labels": "requirement"}
+{"text": "Candidate: Mobile is more important for me\nContext: Mobile is more important for me.", "labels": "not_requirement"}
+{"text": "Candidate: Mobile is more important for me.\nContext: Mobile is more important for me.", "labels": "not_requirement"}
+{"text": "Candidate: It should work perfectly on a small screen\nContext: It should work perfectly on a small screen.", "labels": "requirement"}
+{"text": "Candidate: It should work perfectly on a small screen.\nContext: It should work perfectly on a small screen.", "labels": "requirement"}
+{"text": "Candidate: Desktop can be more detailed\nContext: Desktop can be more detailed, but mobile has to be… smooth.", "labels": "not_requirement"}
+{"text": "Candidate: but mobile has to be… smooth\nContext: Desktop can be more detailed, but mobile has to be… smooth.", "labels": "not_requirement"}
+{"text": "Candidate: Desktop can be more detailed, but mobile has to be… smooth\nContext: Desktop can be more detailed, but mobile has to be… smooth.", "labels": "not_requirement"}
+{"text": "Candidate: Desktop can be more detailed, but mobile has to be… smooth.\nContext: Desktop can be more detailed, but mobile has to be… smooth.", "labels": "not_requirement"}
+{"text": "Candidate: advanced filters might be easier on desktop\nContext: Like, advanced filters might be easier on desktop.", "labels": "not_requirement"}
+{"text": "Candidate: Like, advanced filters might be easier on desktop\nContext: Like, advanced filters might be easier on desktop.", "labels": "not_requirement"}
+{"text": "Candidate: Like, advanced filters might be easier on desktop.\nContext: Like, advanced filters might be easier on desktop.", "labels": "not_requirement"}
+{"text": "Candidate: check-in—should be identical\nContext: But core things—search, book, check-in—should be identical.", "labels": "requirement"}
+{"text": "Candidate: But core things—search, book, check-in—should be identical\nContext: But core things—search, book, check-in—should be identical.", "labels": "requirement"}
+{"text": "Candidate: But core things—search, book, check-in—should be identical.\nContext: But core things—search, book, check-in—should be identical.", "labels": "requirement"}
+{"text": "Candidate: The system should allow staff to mark items as lost\nContext: The system should allow staff to mark items as lost", "labels": "requirement"}
+{"text": "Candidate: calculate replacement costs\nContext: calculate replacement costs", "labels": "requirement"}
+{"text": "Candidate: handle partial payments\nContext: handle partial payments", "labels": "requirement"}
+{"text": "Candidate: interlibrary loans\nContext: interlibrary loans", "labels": "requirement"}
+{"text": "Candidate: So logistics tracking as well?\\nParticipant: Yeah, exactly\nContext: So logistics tracking as well?\\nParticipant: Yeah, exactly", "labels": "requirement"}
+{"text": "Candidate: Hmm… lost or damaged books, for example\nContext: Hmm… lost or damaged books, for example.", "labels": "not_requirement"}
+{"text": "Candidate: Hmm… lost or damaged books\nContext: Hmm… lost or damaged books, for example.", "labels": "not_requirement"}
+{"text": "Candidate: Hmm… lost or damaged books, for example.\nContext: Hmm… lost or damaged books, for example.", "labels": "not_requirement"}
+{"text": "Candidate: The system should allow staff to mark items as lost\nContext: The system should allow staff to mark items as lost, calculate replacement costs, maybe handle partial payments.", "labels": "requirement"}
+{"text": "Candidate: maybe handle partial payments\nContext: The system should allow staff to mark items as lost, calculate replacement costs, maybe handle partial payments.", "labels": "requirement"}
+{"text": "Candidate: calculate replacement costs\nContext: The system should allow staff to mark items as lost, calculate replacement costs, maybe handle partial payments.", "labels": "requirement"}
+{"text": "Candidate: interlibrary loans—that's more complex\nContext: Also, interlibrary loans—that's more complex.", "labels": "requirement"}
+{"text": "Candidate: Also, interlibrary loans—that's more complex\nContext: Also, interlibrary loans—that's more complex.", "labels": "requirement"}
+{"text": "Candidate: Also, interlibrary loans—that's more complex.\nContext: Also, interlibrary loans—that's more complex.", "labels": "requirement"}
+{"text": "Candidate: Items moving between branches or even different library systems\nContext: Items moving between branches or even different library systems.", "labels": "not_requirement"}
+{"text": "Candidate: Items moving between branches or even different library systems.\nContext: Items moving between branches or even different library systems.", "labels": "not_requirement"}
+{"text": "Candidate: Tracking that reliably is… non-trivial\nContext: Tracking that reliably is… non-trivial.", "labels": "not_requirement"}
+{"text": "Candidate: Tracking that reliably is… non-trivial.\nContext: Tracking that reliably is… non-trivial.", "labels": "not_requirement"}
+{"text": "Candidate: It would be nice if the system could handle partial refunds\nContext: It would be nice if the system could handle partial refunds", "labels": "requirement"}
+{"text": "Candidate: transferring tickets to another person\nContext: transferring tickets to another person", "labels": "requirement"}
+{"text": "Candidate: allow refunds up to a certain date\nContext: allow refunds up to a certain date", "labels": "requirement"}
+{"text": "Candidate: flexible refund policies?\\nParticipant: Yeah, flexible, but still controlled. We don't want people abusing it\nContext: flexible refund policies?\\nParticipant: Yeah, flexible, but still controlled. We don't want people abusing it", "labels": "requirement"}
+{"text": "Candidate: exceptions happen—like if an event is canceled or postponed\nContext: exceptions happen—like if an event is canceled or postponed", "labels": "requirement"}
+{"text": "Candidate: but exceptions happen—like if an event is canceled or postponed\nContext: We usually allow refunds up to a certain date, but exceptions happen—like if an event is canceled or postponed.", "labels": "requirement"}
+{"text": "Candidate: We usually allow refunds up to a certain date\nContext: We usually allow refunds up to a certain date, but exceptions happen—like if an event is canceled or postponed.", "labels": "requirement"}
+{"text": "Candidate: or transferring tickets to another person\nContext: It would be nice if the system could handle partial refunds, or transferring tickets to another person.", "labels": "requirement"}
+{"text": "Candidate: It would be nice if the system could handle partial refunds\nContext: It would be nice if the system could handle partial refunds, or transferring tickets to another person.", "labels": "requirement"}
+{"text": "Candidate: so it shouldn't be too rigid\nContext: But sometimes we decide those things case by case, so it shouldn't be too rigid.", "labels": "not_requirement"}
+{"text": "Candidate: But sometimes we decide those things case by case, so it shouldn't be too rigid\nContext: But sometimes we decide those things case by case, so it shouldn't be too rigid.", "labels": "not_requirement"}
+{"text": "Candidate: But sometimes we decide those things case by case\nContext: But sometimes we decide those things case by case, so it shouldn't be too rigid.", "labels": "not_requirement"}
+{"text": "Candidate: But sometimes we decide those things case by case, so it shouldn't be too rigid.\nContext: But sometimes we decide those things case by case, so it shouldn't be too rigid.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, flexible, but still controlled\nContext: Yeah, flexible, but still controlled.", "labels": "requirement"}
+{"text": "Candidate: Yeah, flexible, but still controlled.\nContext: Yeah, flexible, but still controlled.", "labels": "requirement"}
+{"text": "Candidate: We don't want people abusing it\nContext: We don't want people abusing it.", "labels": "requirement"}
+{"text": "Candidate: We don't want people abusing it.\nContext: We don't want people abusing it.", "labels": "requirement"}
+{"text": "Candidate: sometimes I'm in areas with bad signal. At least let me see existing data\nContext: sometimes I'm in areas with bad signal. At least let me see existing data", "labels": "requirement"}
+{"text": "Candidate: read-only offline mode?\\nParticipant: Yeah\nContext: read-only offline mode?\\nParticipant: Yeah", "labels": "requirement"}
+{"text": "Candidate: sometimes I'm in areas with bad signal\nContext: Hmm… yeah, sometimes I'm in areas with bad signal.", "labels": "requirement"}
+{"text": "Candidate: Hmm… yeah, sometimes I'm in areas with bad signal\nContext: Hmm… yeah, sometimes I'm in areas with bad signal.", "labels": "requirement"}
+{"text": "Candidate: Hmm… yeah, sometimes I'm in areas with bad signal.\nContext: Hmm… yeah, sometimes I'm in areas with bad signal.", "labels": "requirement"}
+{"text": "Candidate: At least let me see existing data\nContext: At least let me see existing data.", "labels": "requirement"}
+{"text": "Candidate: At least let me see existing data.\nContext: At least let me see existing data.", "labels": "requirement"}
+{"text": "Candidate: Yeah, that sounds right\nContext: Yeah, that sounds right.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, that sounds right.\nContext: Yeah, that sounds right.", "labels": "not_requirement"}
+{"text": "Candidate: If a book is checked out, I should be able to place a hold easily\nContext: If a book is checked out, I should be able to place a hold easily", "labels": "requirement"}
+{"text": "Candidate: The system should queue requests—first come, first served\nContext: The system should queue requests—first come, first served", "labels": "requirement"}
+{"text": "Candidate: also notify me when it's ready. Email, SMS, maybe even app notifications\nContext: also notify me when it's ready. Email, SMS, maybe even app notifications", "labels": "requirement"}
+{"text": "Candidate: notifications shouldn't be delayed—timeliness matters here\nContext: notifications shouldn't be delayed—timeliness matters here", "labels": "requirement"}
+{"text": "Candidate: pickup window, like 3–5 days\nContext: pickup window, like 3–5 days", "labels": "requirement"}
+{"text": "Candidate: there should be a pickup window\nContext: there should be a pickup window", "labels": "requirement"}
+{"text": "Candidate: If a book is checked out, I should be able to place a hold easily\nContext: If a book is checked out, I should be able to place a hold easily.", "labels": "requirement"}
+{"text": "Candidate: If a book is checked out\nContext: If a book is checked out, I should be able to place a hold easily.", "labels": "requirement"}
+{"text": "Candidate: I should be able to place a hold easily\nContext: If a book is checked out, I should be able to place a hold easily.", "labels": "requirement"}
+{"text": "Candidate: If a book is checked out, I should be able to place a hold easily.\nContext: If a book is checked out, I should be able to place a hold easily.", "labels": "requirement"}
+{"text": "Candidate: The system should queue requests—first come\nContext: The system should queue requests—first come, first served—but also notify me when it's ready.", "labels": "requirement"}
+{"text": "Candidate: first served—but also notify me when it's ready\nContext: The system should queue requests—first come, first served—but also notify me when it's ready.", "labels": "requirement"}
+{"text": "Candidate: The system should queue requests—first come, first served—but also notify me when it's ready\nContext: The system should queue requests—first come, first served—but also notify me when it's ready.", "labels": "requirement"}
+{"text": "Candidate: The system should queue requests—first come, first served—but also notify me when it's ready.\nContext: The system should queue requests—first come, first served—but also notify me when it's ready.", "labels": "requirement"}
+{"text": "Candidate: maybe even app notifications\nContext: Email, SMS, maybe even app notifications.", "labels": "requirement"}
+{"text": "Candidate: Email, SMS, maybe even app notifications\nContext: Email, SMS, maybe even app notifications.", "labels": "requirement"}
+{"text": "Candidate: Email, SMS, maybe even app notifications.\nContext: Email, SMS, maybe even app notifications.", "labels": "requirement"}
+{"text": "Candidate: But notifications shouldn't be delayed—timeliness matters here\nContext: But notifications shouldn't be delayed—timeliness matters here.", "labels": "requirement"}
+{"text": "Candidate: But notifications shouldn't be delayed—timeliness matters here.\nContext: But notifications shouldn't be delayed—timeliness matters here.", "labels": "requirement"}
+{"text": "Candidate: there should be a pickup window\nContext: Also, there should be a pickup window, like 3–5 days, and then it goes to the next person.", "labels": "requirement"}
+{"text": "Candidate: and then it goes to the next person\nContext: Also, there should be a pickup window, like 3–5 days, and then it goes to the next person.", "labels": "not_requirement"}
+{"text": "Candidate: for reservations—what kind of information should be stored?\\nParticipant: Name, contact info, party size, time, obviously. But also preferences—like window seating, allergies, VIP status\nContext: for reservations—what kind of information should be stored?\\nParticipant: Name, contact info, party size, time, obviously. But also preferences—like window seating, allergies, VIP status", "labels": "requirement"}
+{"text": "Candidate: repeat customers who expect us to remember them, and right now that's all in people's heads. The system should surface that instantly, like, \"Hey, this guest prefers a quiet corner and hates high tables.\"\nContext: repeat customers who expect us to remember them, and right now that's all in people's heads. The system should surface that instantly, like, \"Hey, this guest prefers a quiet corner and hates high tables.\"", "labels": "requirement"}
+{"text": "Candidate: instantly\nContext: instantly", "labels": "requirement"}
+{"text": "Candidate: we need tagging—like \"no-show risk\" or \"special occasion\"\nContext: we need tagging—like \"no-show risk\" or \"special occasion\"", "labels": "requirement"}
+{"text": "Candidate: Name, contact info, party size, time, obviously\nContext: Name, contact info, party size, time, obviously.", "labels": "requirement"}
+{"text": "Candidate: Name, contact info, party size, time, obviously.\nContext: Name, contact info, party size, time, obviously.", "labels": "requirement"}
+{"text": "Candidate: that sort of thing\nContext: But also preferences—like window seating, allergies, VIP status, that sort of thing.", "labels": "not_requirement"}
+{"text": "Candidate: But also preferences—like window seating\nContext: But also preferences—like window seating, allergies, VIP status, that sort of thing.", "labels": "requirement"}
+{"text": "Candidate: But also preferences—like window seating, allergies, VIP status, that sort of thing\nContext: But also preferences—like window seating, allergies, VIP status, that sort of thing.", "labels": "requirement"}
+{"text": "Candidate: But also preferences—like window seating, allergies, VIP status, that sort of thing.\nContext: But also preferences—like window seating, allergies, VIP status, that sort of thing.", "labels": "requirement"}
+{"text": "Candidate: We have repeat customers who expect us to remember them, and right now that's all in people's heads\nContext: We have repeat customers who expect us to remember them, and right now that's all in people's heads.", "labels": "requirement"}
+{"text": "Candidate: We have repeat customers who expect us to remember them\nContext: We have repeat customers who expect us to remember them, and right now that's all in people's heads.", "labels": "requirement"}
+{"text": "Candidate: and right now that's all in people's heads\nContext: We have repeat customers who expect us to remember them, and right now that's all in people's heads.", "labels": "requirement"}
+{"text": "Candidate: We have repeat customers who expect us to remember them, and right now that's all in people's heads.\nContext: We have repeat customers who expect us to remember them, and right now that's all in people's heads.", "labels": "requirement"}
+{"text": "Candidate: this guest prefers a quiet corner and hates high tables.\" That builds trust\nContext: The system should surface that instantly, like, \"Hey, this guest prefers a quiet corner and hates high tables.\" That builds trust.", "labels": "requirement"}
+{"text": "Candidate: we need tagging—like \"no-show risk\" or \"special occasion\"—because those influence how we prioritize\nContext: Also, we need tagging—like \"no-show risk\" or \"special occasion\"—because those influence how we prioritize.", "labels": "requirement"}
+{"text": "Candidate: Also, we need tagging—like \"no-show risk\" or \"special occasion\"—because those influence how we prioritize\nContext: Also, we need tagging—like \"no-show risk\" or \"special occasion\"—because those influence how we prioritize.", "labels": "requirement"}
+{"text": "Candidate: Also, we need tagging—like \"no-show risk\" or \"special occasion\"—because those influence how we prioritize.\nContext: Also, we need tagging—like \"no-show risk\" or \"special occasion\"—because those influence how we prioritize.", "labels": "requirement"}
+{"text": "Candidate: sometimes… we slightly oversell, assuming a few no-shows. Not officially, of course. So I guess the system should allow that\nContext: sometimes… we slightly oversell, assuming a few no-shows. Not officially, of course. So I guess the system should allow that", "labels": "requirement"}
+{"text": "Candidate: but also warn us\nContext: but also warn us", "labels": "requirement"}
+{"text": "Candidate: configurable capacity buffer?\\nParticipant: Yeah, that sounds right\nContext: configurable capacity buffer?\\nParticipant: Yeah, that sounds right", "labels": "requirement"}
+{"text": "Candidate: Oh yeah, that's important\nContext: Oh yeah, that's important.", "labels": "not_requirement"}
+{"text": "Candidate: Oh yeah, that's important.\nContext: Oh yeah, that's important.", "labels": "not_requirement"}
+{"text": "Candidate: We usually have strict limits because of fire regulations and venue size\nContext: We usually have strict limits because of fire regulations and venue size.", "labels": "not_requirement"}
+{"text": "Candidate: We usually have strict limits because of fire regulations and venue size.\nContext: We usually have strict limits because of fire regulations and venue size.", "labels": "not_requirement"}
+{"text": "Candidate: But sometimes… we slightly oversell\nContext: But sometimes… we slightly oversell, assuming a few no-shows.", "labels": "requirement"}
+{"text": "Candidate: assuming a few no-shows\nContext: But sometimes… we slightly oversell, assuming a few no-shows.", "labels": "requirement"}
+{"text": "Candidate: But sometimes… we slightly oversell, assuming a few no-shows\nContext: But sometimes… we slightly oversell, assuming a few no-shows.", "labels": "requirement"}
+{"text": "Candidate: But sometimes… we slightly oversell, assuming a few no-shows.\nContext: But sometimes… we slightly oversell, assuming a few no-shows.", "labels": "requirement"}
+{"text": "Candidate: Not officially, of course\nContext: Not officially, of course.", "labels": "requirement"}
+{"text": "Candidate: Not officially, of course.\nContext: Not officially, of course.", "labels": "requirement"}
+{"text": "Candidate: So I guess the system should allow that\nContext: So I guess the system should allow that, but also warn us?", "labels": "requirement"}
+{"text": "Candidate: but also warn us?\nContext: So I guess the system should allow that, but also warn us?", "labels": "requirement"}
+{"text": "Candidate: I don't know, it's a bit… situational\nContext: I don't know, it's a bit… situational.", "labels": "not_requirement"}
+{"text": "Candidate: it's a bit… situational\nContext: I don't know, it's a bit… situational.", "labels": "not_requirement"}
+{"text": "Candidate: I don't know, it's a bit… situational.\nContext: I don't know, it's a bit… situational.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, that sounds right\nContext: Yeah, that sounds right.", "labels": "requirement"}
+{"text": "Candidate: Yeah, that sounds right.\nContext: Yeah, that sounds right.", "labels": "requirement"}
+{"text": "Candidate: But not too obvious—like\nContext: But not too obvious—like, we don't want staff accidentally overdoing it.", "labels": "not_requirement"}
+{"text": "Candidate: we don't want staff accidentally overdoing it\nContext: But not too obvious—like, we don't want staff accidentally overdoing it.", "labels": "not_requirement"}
+{"text": "Candidate: But not too obvious—like, we don't want staff accidentally overdoing it\nContext: But not too obvious—like, we don't want staff accidentally overdoing it.", "labels": "not_requirement"}
+{"text": "Candidate: But not too obvious—like, we don't want staff accidentally overdoing it.\nContext: But not too obvious—like, we don't want staff accidentally overdoing it.", "labels": "not_requirement"}
+{"text": "Candidate: confirmation\nContext: confirmation", "labels": "requirement"}
+{"text": "Candidate: reminder before the viewing\nContext: reminder before the viewing", "labels": "requirement"}
+{"text": "Candidate: but not too many\nContext: Yes, but not too many.", "labels": "not_requirement"}
+{"text": "Candidate: Yes, but not too many\nContext: Yes, but not too many.", "labels": "not_requirement"}
+{"text": "Candidate: Yes, but not too many.\nContext: Yes, but not too many.", "labels": "not_requirement"}
+{"text": "Candidate: it should handle slow connections gracefully\nContext: it should handle slow connections gracefully", "labels": "requirement"}
+{"text": "Candidate: partial updates\nContext: partial updates", "labels": "requirement"}
+{"text": "Candidate: caching?\\nParticipant: Yeah, that sounds right\nContext: caching?\\nParticipant: Yeah, that sounds right", "labels": "requirement"}
+{"text": "Candidate: Also, battery usage—I don't want the app draining my phone\nContext: Also, battery usage—I don't want the app draining my phone", "labels": "requirement"}
+{"text": "Candidate: internet isn't always reliable when traveling\nContext: Hmm… well, internet isn't always reliable when traveling.", "labels": "not_requirement"}
+{"text": "Candidate: Hmm… well, internet isn't always reliable when traveling\nContext: Hmm… well, internet isn't always reliable when traveling.", "labels": "not_requirement"}
+{"text": "Candidate: Hmm… well, internet isn't always reliable when traveling.\nContext: Hmm… well, internet isn't always reliable when traveling.", "labels": "not_requirement"}
+{"text": "Candidate: So maybe it should handle slow connections gracefully\nContext: So maybe it should handle slow connections gracefully.", "labels": "requirement"}
+{"text": "Candidate: So maybe it should handle slow connections gracefully.\nContext: So maybe it should handle slow connections gracefully.", "labels": "requirement"}
+{"text": "Candidate: Like, don't reload everything if one thing changes\nContext: Like, don't reload everything if one thing changes.", "labels": "not_requirement"}
+{"text": "Candidate: don't reload everything if one thing changes\nContext: Like, don't reload everything if one thing changes.", "labels": "not_requirement"}
+{"text": "Candidate: Like, don't reload everything if one thing changes.\nContext: Like, don't reload everything if one thing changes.", "labels": "not_requirement"}
+{"text": "Candidate: battery usage—I don't want the app draining my phone\nContext: Also, battery usage—I don't want the app draining my phone.", "labels": "requirement"}
+{"text": "Candidate: Also, battery usage—I don't want the app draining my phone\nContext: Also, battery usage—I don't want the app draining my phone.", "labels": "requirement"}
+{"text": "Candidate: Also, battery usage—I don't want the app draining my phone.\nContext: Also, battery usage—I don't want the app draining my phone.", "labels": "requirement"}
+{"text": "Candidate: What about reporting or analytics?\\nParticipant: Oh, we need that. Things like table turnover rate, average dining time, peak hours, no-show rates\nContext: What about reporting or analytics?\\nParticipant: Oh, we need that. Things like table turnover rate, average dining time, peak hours, no-show rates", "labels": "requirement"}
+{"text": "Candidate: If the system can show trends over time, even better\nContext: If the system can show trends over time, even better", "labels": "requirement"}
+{"text": "Candidate: we need that\nContext: Oh, we need that.", "labels": "requirement"}
+{"text": "Candidate: Oh, we need that\nContext: Oh, we need that.", "labels": "requirement"}
+{"text": "Candidate: Oh, we need that.\nContext: Oh, we need that.", "labels": "requirement"}
+{"text": "Candidate: Things like table turnover rate, average dining time, peak hours, no-show rates\nContext: Things like table turnover rate, average dining time, peak hours, no-show rates.", "labels": "requirement"}
+{"text": "Candidate: Things like table turnover rate\nContext: Things like table turnover rate, average dining time, peak hours, no-show rates.", "labels": "requirement"}
+{"text": "Candidate: Things like table turnover rate, average dining time, peak hours, no-show rates.\nContext: Things like table turnover rate, average dining time, peak hours, no-show rates.", "labels": "requirement"}
+{"text": "Candidate: anything that helps optimize operations\nContext: Basically, anything that helps optimize operations.", "labels": "not_requirement"}
+{"text": "Candidate: Basically, anything that helps optimize operations\nContext: Basically, anything that helps optimize operations.", "labels": "not_requirement"}
+{"text": "Candidate: Basically, anything that helps optimize operations.\nContext: Basically, anything that helps optimize operations.", "labels": "not_requirement"}
+{"text": "Candidate: If the system can show trends over time\nContext: If the system can show trends over time, even better.", "labels": "requirement"}
+{"text": "Candidate: If the system can show trends over time, even better\nContext: If the system can show trends over time, even better.", "labels": "requirement"}
+{"text": "Candidate: If the system can show trends over time, even better.\nContext: If the system can show trends over time, even better.", "labels": "requirement"}
+{"text": "Candidate: but data would make decisions more… grounded\nContext: Right now, we kind of rely on gut feeling, but data would make decisions more… grounded.", "labels": "not_requirement"}
+{"text": "Candidate: we kind of rely on gut feeling\nContext: Right now, we kind of rely on gut feeling, but data would make decisions more… grounded.", "labels": "not_requirement"}
+{"text": "Candidate: the system should unify all inputs\nContext: the system should unify all inputs", "labels": "requirement"}
+{"text": "Candidate: and automate at least part of that decision-making.\nContext: and automate at least part of that decision-making.", "labels": "requirement"}
+{"text": "Candidate: We use a digital booking platform, but we also take phone reservations, walk-ins, even Instagram messages sometimes. Then the host transfers all that into a central screen\nContext: We use a digital booking platform, but we also take phone reservations, walk-ins, even Instagram messages sometimes. Then the host transfers all that into a central screen", "labels": "requirement"}
+{"text": "Candidate: so right now it's a mix\nContext: Uh, yeah, so right now it's a mix, honestly.", "labels": "not_requirement"}
+{"text": "Candidate: Uh, yeah, so right now it's a mix, honestly\nContext: Uh, yeah, so right now it's a mix, honestly.", "labels": "not_requirement"}
+{"text": "Candidate: Uh, yeah, so right now it's a mix, honestly.\nContext: Uh, yeah, so right now it's a mix, honestly.", "labels": "not_requirement"}
+{"text": "Candidate: but we also take phone reservations\nContext: We use a digital booking platform, but we also take phone reservations, walk-ins, even Instagram messages sometimes.", "labels": "requirement"}
+{"text": "Candidate: even Instagram messages sometimes\nContext: We use a digital booking platform, but we also take phone reservations, walk-ins, even Instagram messages sometimes.", "labels": "requirement"}
+{"text": "Candidate: We use a digital booking platform, but we also take phone reservations, walk-ins, even Instagram messages sometimes\nContext: We use a digital booking platform, but we also take phone reservations, walk-ins, even Instagram messages sometimes.", "labels": "requirement"}
+{"text": "Candidate: We use a digital booking platform\nContext: We use a digital booking platform, but we also take phone reservations, walk-ins, even Instagram messages sometimes.", "labels": "requirement"}
+{"text": "Candidate: We use a digital booking platform, but we also take phone reservations, walk-ins, even Instagram messages sometimes.\nContext: We use a digital booking platform, but we also take phone reservations, walk-ins, even Instagram messages sometimes.", "labels": "requirement"}
+{"text": "Candidate: which happens more than I'd like\nContext: Then the host transfers all that into a central screen—well, sometimes paper if the system's down, which happens more than I'd like.", "labels": "not_requirement"}
+{"text": "Candidate: sometimes paper if the system's down\nContext: Then the host transfers all that into a central screen—well, sometimes paper if the system's down, which happens more than I'd like.", "labels": "not_requirement"}
+{"text": "Candidate: Then the host transfers all that into a central screen—well, sometimes paper if the system's down, which happens more than I'd like\nContext: Then the host transfers all that into a central screen—well, sometimes paper if the system's down, which happens more than I'd like.", "labels": "not_requirement"}
+{"text": "Candidate: Then the host transfers all that into a central screen—well\nContext: Then the host transfers all that into a central screen—well, sometimes paper if the system's down, which happens more than I'd like.", "labels": "requirement"}
+{"text": "Candidate: Then the host transfers all that into a central screen—well, sometimes paper if the system's down, which happens more than I'd like.\nContext: Then the host transfers all that into a central screen—well, sometimes paper if the system's down, which happens more than I'd like.", "labels": "not_requirement"}
+{"text": "Candidate: the host looks at a floor plan and kind of… juggles things based on party size\nContext: Table assignment is mostly manual; the host looks at a floor plan and kind of… juggles things based on party size, expected turnover time, and, uh, server load.", "labels": "not_requirement"}
+{"text": "Candidate: Table assignment is mostly manual; the host looks at a floor plan and kind of… juggles things based on party size, expected turnover time, and, uh, server load\nContext: Table assignment is mostly manual; the host looks at a floor plan and kind of… juggles things based on party size, expected turnover time, and, uh, server load.", "labels": "not_requirement"}
+{"text": "Candidate: Table assignment is mostly manual\nContext: Table assignment is mostly manual; the host looks at a floor plan and kind of… juggles things based on party size, expected turnover time, and, uh, server load.", "labels": "not_requirement"}
+{"text": "Candidate: the host looks at a floor plan and kind of… juggles things based on party size, expected turnover time, and, uh, server load\nContext: Table assignment is mostly manual; the host looks at a floor plan and kind of… juggles things based on party size, expected turnover time, and, uh, server load.", "labels": "not_requirement"}
+{"text": "Candidate: Table assignment is mostly manual; the host looks at a floor plan and kind of… juggles things based on party size, expected turnover time, and, uh, server load.\nContext: Table assignment is mostly manual; the host looks at a floor plan and kind of… juggles things based on party size, expected turnover time, and, uh, server load.", "labels": "not_requirement"}
+{"text": "Candidate: you know—you're constantly adjusting to avoid collisions\nContext: It's like air traffic control, you know—you're constantly adjusting to avoid collisions.", "labels": "not_requirement"}
+{"text": "Candidate: It's like air traffic control, you know—you're constantly adjusting to avoid collisions\nContext: It's like air traffic control, you know—you're constantly adjusting to avoid collisions.", "labels": "not_requirement"}
+{"text": "Candidate: It's like air traffic control\nContext: It's like air traffic control, you know—you're constantly adjusting to avoid collisions.", "labels": "not_requirement"}
+{"text": "Candidate: It's like air traffic control, you know—you're constantly adjusting to avoid collisions.\nContext: It's like air traffic control, you know—you're constantly adjusting to avoid collisions.", "labels": "not_requirement"}
+{"text": "Candidate: Ideally, the system should unify all inputs and automate at least part of that decision-making\nContext: Ideally, the system should unify all inputs and automate at least part of that decision-making.", "labels": "requirement"}
+{"text": "Candidate: Uh… I don't, really\nContext: Uh… I don't, really.", "labels": "not_requirement"}
+{"text": "Candidate: Uh… I don't, really.\nContext: Uh… I don't, really.", "labels": "not_requirement"}
+{"text": "Candidate: or it's in emails\nContext: I mean, I remember stuff, or it's in emails.", "labels": "not_requirement"}
+{"text": "Candidate: I mean, I remember stuff, or it's in emails\nContext: I mean, I remember stuff, or it's in emails.", "labels": "not_requirement"}
+{"text": "Candidate: I mean, I remember stuff, or it's in emails.\nContext: I mean, I remember stuff, or it's in emails.", "labels": "not_requirement"}
+{"text": "Candidate: Sometimes I write notes after a call\nContext: Sometimes I write notes after a call, but not always.", "labels": "not_requirement"}
+{"text": "Candidate: Sometimes I write notes after a call, but not always\nContext: Sometimes I write notes after a call, but not always.", "labels": "not_requirement"}
+{"text": "Candidate: Sometimes I write notes after a call, but not always.\nContext: Sometimes I write notes after a call, but not always.", "labels": "not_requirement"}
+{"text": "Candidate: Do you need analytics?\\nParticipant: Uh… I mean, maybe. Like how many deals I've closed, conversion rates\nContext: Do you need analytics?\\nParticipant: Uh… I mean, maybe. Like how many deals I've closed, conversion rates", "labels": "requirement"}
+{"text": "Candidate: Unless it's super easy to access. If it's buried in menus, I won't look at it\nContext: Unless it's super easy to access. If it's buried in menus, I won't look at it", "labels": "requirement"}
+{"text": "Candidate: Uh… I mean, maybe\nContext: Uh… I mean, maybe.", "labels": "requirement"}
+{"text": "Candidate: Uh… I mean, maybe.\nContext: Uh… I mean, maybe.", "labels": "requirement"}
+{"text": "Candidate: Like how many deals I've closed, conversion rates… but honestly I don't check that often\nContext: Like how many deals I've closed, conversion rates… but honestly I don't check that often.", "labels": "not_requirement"}
+{"text": "Candidate: conversion rates… but honestly I don't check that often\nContext: Like how many deals I've closed, conversion rates… but honestly I don't check that often.", "labels": "not_requirement"}
+{"text": "Candidate: Like how many deals I've closed\nContext: Like how many deals I've closed, conversion rates… but honestly I don't check that often.", "labels": "requirement"}
+{"text": "Candidate: Like how many deals I've closed, conversion rates… but honestly I don't check that often.\nContext: Like how many deals I've closed, conversion rates… but honestly I don't check that often.", "labels": "not_requirement"}
+{"text": "Candidate: Unless it's super easy to access\nContext: Unless it's super easy to access.", "labels": "requirement"}
+{"text": "Candidate: Unless it's super easy to access.\nContext: Unless it's super easy to access.", "labels": "requirement"}
+{"text": "Candidate: If it's buried in menus\nContext: If it's buried in menus, I won't look at it.", "labels": "requirement"}
+{"text": "Candidate: If it's buried in menus, I won't look at it\nContext: If it's buried in menus, I won't look at it.", "labels": "requirement"}
+{"text": "Candidate: I won't look at it\nContext: If it's buried in menus, I won't look at it.", "labels": "requirement"}
+{"text": "Candidate: If it's buried in menus, I won't look at it.\nContext: If it's buried in menus, I won't look at it.", "labels": "requirement"}
+{"text": "Candidate: once you find a book, what information do you expect to see?\\nParticipant: Well, the usual metadata—title, author, publication year—but also things like edition, ISBN, subject headings\nContext: once you find a book, what information do you expect to see?\\nParticipant: Well, the usual metadata—title, author, publication year—but also things like edition, ISBN, subject headings", "labels": "requirement"}
+{"text": "Candidate: MARC records already have that, so the system should expose it properly\nContext: MARC records already have that, so the system should expose it properly", "labels": "requirement"}
+{"text": "Candidate: Availability is key—like which branch has it, whether it's checked out, due date if it is\nContext: Availability is key—like which branch has it, whether it's checked out, due date if it is", "labels": "requirement"}
+{"text": "Candidate: ideally, a real-time status\nContext: ideally, a real-time status", "labels": "requirement"}
+{"text": "Candidate: it would be nice to see related items, like \"people who borrowed this also borrowed…\"\nContext: it would be nice to see related items, like \"people who borrowed this also borrowed…\"", "labels": "requirement"}
+{"text": "Candidate: publication year—but also things like edition\nContext: Well, the usual metadata—title, author, publication year—but also things like edition, ISBN, subject headings.", "labels": "requirement"}
+{"text": "Candidate: MARC records already have that, so the system should expose it properly\nContext: MARC records already have that, so the system should expose it properly.", "labels": "requirement"}
+{"text": "Candidate: so the system should expose it properly\nContext: MARC records already have that, so the system should expose it properly.", "labels": "requirement"}
+{"text": "Candidate: MARC records already have that\nContext: MARC records already have that, so the system should expose it properly.", "labels": "requirement"}
+{"text": "Candidate: MARC records already have that, so the system should expose it properly.\nContext: MARC records already have that, so the system should expose it properly.", "labels": "requirement"}
+{"text": "Candidate: due date if it is\nContext: Availability is key—like which branch has it, whether it's checked out, due date if it is.", "labels": "requirement"}
+{"text": "Candidate: whether it's checked out\nContext: Availability is key—like which branch has it, whether it's checked out, due date if it is.", "labels": "requirement"}
+{"text": "Candidate: Availability is key—like which branch has it, whether it's checked out, due date if it is\nContext: Availability is key—like which branch has it, whether it's checked out, due date if it is.", "labels": "requirement"}
+{"text": "Candidate: Availability is key—like which branch has it\nContext: Availability is key—like which branch has it, whether it's checked out, due date if it is.", "labels": "requirement"}
+{"text": "Candidate: Availability is key—like which branch has it, whether it's checked out, due date if it is.\nContext: Availability is key—like which branch has it, whether it's checked out, due date if it is.", "labels": "requirement"}
+{"text": "Candidate: And ideally, a real-time status—because sometimes systems lag behind reality\nContext: And ideally, a real-time status—because sometimes systems lag behind reality.", "labels": "requirement"}
+{"text": "Candidate: a real-time status—because sometimes systems lag behind reality\nContext: And ideally, a real-time status—because sometimes systems lag behind reality.", "labels": "not_requirement"}
+{"text": "Candidate: And ideally, a real-time status—because sometimes systems lag behind reality.\nContext: And ideally, a real-time status—because sometimes systems lag behind reality.", "labels": "requirement"}
+{"text": "Candidate: Also, it would be nice to see related items, like \"people who borrowed this also borrowed…\"—not essential, but helpful\nContext: Also, it would be nice to see related items, like \"people who borrowed this also borrowed…\"—not essential, but helpful.", "labels": "requirement"}
+{"text": "Candidate: like \"people who borrowed this also borrowed…\"—not essential\nContext: Also, it would be nice to see related items, like \"people who borrowed this also borrowed…\"—not essential, but helpful.", "labels": "requirement"}
+{"text": "Candidate: it would be nice to see related items\nContext: Also, it would be nice to see related items, like \"people who borrowed this also borrowed…\"—not essential, but helpful.", "labels": "requirement"}
+{"text": "Candidate: Also, it would be nice to see related items, like \"people who borrowed this also borrowed…\"—not essential, but helpful.\nContext: Also, it would be nice to see related items, like \"people who borrowed this also borrowed…\"—not essential, but helpful.", "labels": "requirement"}
+{"text": "Candidate: For listings, do you need to track status changes?\\nParticipant: Yeah—active, under contract, sold, expired… and sometimes \"coming soon.\"\nContext: For listings, do you need to track status changes?\\nParticipant: Yeah—active, under contract, sold, expired… and sometimes \"coming soon.\"", "labels": "requirement"}
+{"text": "Candidate: updates need to be quick\nContext: updates need to be quick", "labels": "requirement"}
+{"text": "Candidate: so updates need to be quick\nContext: Yeah—active, under contract, sold, expired… and sometimes \"coming soon.\" But those change fast, so updates need to be quick.", "labels": "requirement"}
+{"text": "Candidate: expired… and sometimes \"coming soon.\" But those change fast\nContext: Yeah—active, under contract, sold, expired… and sometimes \"coming soon.\" But those change fast, so updates need to be quick.", "labels": "not_requirement"}
+{"text": "Candidate: search by title or author, sometimes keywords\nContext: search by title or author, sometimes keywords", "labels": "requirement"}
+{"text": "Candidate: It would be nice if it handled things like synonyms or partial matches better, you know? Like, if I misspell something slightly, it shouldn't just give me zero results\nContext: It would be nice if it handled things like synonyms or partial matches better, you know? Like, if I misspell something slightly, it shouldn't just give me zero results", "labels": "requirement"}
+{"text": "Candidate: filtering is important—by availability, format, language\nContext: filtering is important—by availability, format, language", "labels": "requirement"}
+{"text": "Candidate: filters should be fast. If I click a filter and wait two seconds, it feels broken\nContext: filters should be fast. If I click a filter and wait two seconds, it feels broken", "labels": "requirement"}
+{"text": "Candidate: Should it also support advanced queries?\\nParticipant: Yeah, like Boolean search—AND, OR, NOT\nContext: Should it also support advanced queries?\\nParticipant: Yeah, like Boolean search—AND, OR, NOT", "labels": "requirement"}
+{"text": "Candidate: but don't force it on casual users\nContext: but don't force it on casual users", "labels": "requirement"}
+{"text": "Candidate: so… I typically use the OPAC—Online Public Access Catalog—but honestly\nContext: Uh, yeah, so… I typically use the OPAC—Online Public Access Catalog—but honestly, it's… not always great.", "labels": "not_requirement"}
+{"text": "Candidate: it's… not always great\nContext: Uh, yeah, so… I typically use the OPAC—Online Public Access Catalog—but honestly, it's… not always great.", "labels": "not_requirement"}
+{"text": "Candidate: Uh, yeah, so… I typically use the OPAC—Online Public Access Catalog—but honestly, it's… not always great\nContext: Uh, yeah, so… I typically use the OPAC—Online Public Access Catalog—but honestly, it's… not always great.", "labels": "not_requirement"}
+{"text": "Candidate: Uh, yeah, so… I typically use the OPAC—Online Public Access Catalog—but honestly, it's… not always great.\nContext: Uh, yeah, so… I typically use the OPAC—Online Public Access Catalog—but honestly, it's… not always great.", "labels": "not_requirement"}
+{"text": "Candidate: I search by title or author, sometimes keywords, but the results can be messy\nContext: I search by title or author, sometimes keywords, but the results can be messy.", "labels": "requirement"}
+{"text": "Candidate: I search by title or author\nContext: I search by title or author, sometimes keywords, but the results can be messy.", "labels": "requirement"}
+{"text": "Candidate: but the results can be messy\nContext: I search by title or author, sometimes keywords, but the results can be messy.", "labels": "not_requirement"}
+{"text": "Candidate: I search by title or author, sometimes keywords, but the results can be messy.\nContext: I search by title or author, sometimes keywords, but the results can be messy.", "labels": "requirement"}
+{"text": "Candidate: It would be nice if it handled things like synonyms or partial matches better, you know?\nContext: It would be nice if it handled things like synonyms or partial matches better, you know?", "labels": "requirement"}
+{"text": "Candidate: It would be nice if it handled things like synonyms or partial matches better\nContext: It would be nice if it handled things like synonyms or partial matches better, you know?", "labels": "requirement"}
+{"text": "Candidate: if I misspell something slightly\nContext: Like, if I misspell something slightly, it shouldn't just give me zero results.", "labels": "requirement"}
+{"text": "Candidate: Like, if I misspell something slightly, it shouldn't just give me zero results\nContext: Like, if I misspell something slightly, it shouldn't just give me zero results.", "labels": "requirement"}
+{"text": "Candidate: it shouldn't just give me zero results\nContext: Like, if I misspell something slightly, it shouldn't just give me zero results.", "labels": "requirement"}
+{"text": "Candidate: Like, if I misspell something slightly, it shouldn't just give me zero results.\nContext: Like, if I misspell something slightly, it shouldn't just give me zero results.", "labels": "requirement"}
+{"text": "Candidate: language—but those filters should be fast\nContext: Also, filtering is important—by availability, format, language—but those filters should be fast.", "labels": "not_requirement"}
+{"text": "Candidate: filtering is important—by availability\nContext: Also, filtering is important—by availability, format, language—but those filters should be fast.", "labels": "requirement"}
+{"text": "Candidate: Also, filtering is important—by availability, format, language—but those filters should be fast\nContext: Also, filtering is important—by availability, format, language—but those filters should be fast.", "labels": "requirement"}
+{"text": "Candidate: Also, filtering is important—by availability, format, language—but those filters should be fast.\nContext: Also, filtering is important—by availability, format, language—but those filters should be fast.", "labels": "requirement"}
+{"text": "Candidate: If I click a filter and wait two seconds\nContext: If I click a filter and wait two seconds, it feels broken.", "labels": "requirement"}
+{"text": "Candidate: If I click a filter and wait two seconds, it feels broken\nContext: If I click a filter and wait two seconds, it feels broken.", "labels": "requirement"}
+{"text": "Candidate: If I click a filter and wait two seconds, it feels broken.\nContext: If I click a filter and wait two seconds, it feels broken.", "labels": "requirement"}
+{"text": "Candidate: Imagine Google being slow—that's kind of the expectation now\nContext: Imagine Google being slow—that's kind of the expectation now.", "labels": "not_requirement"}
+{"text": "Candidate: Imagine Google being slow—that's kind of the expectation now.\nContext: Imagine Google being slow—that's kind of the expectation now.", "labels": "not_requirement"}
+{"text": "Candidate: NOT—but don't force it on casual users\nContext: Yeah, like Boolean search—AND, OR, NOT—but don't force it on casual users.", "labels": "requirement"}
+{"text": "Candidate: Yeah, like Boolean search—AND, OR, NOT—but don't force it on casual users\nContext: Yeah, like Boolean search—AND, OR, NOT—but don't force it on casual users.", "labels": "requirement"}
+{"text": "Candidate: Yeah, like Boolean search—AND, OR, NOT—but don't force it on casual users.\nContext: Yeah, like Boolean search—AND, OR, NOT—but don't force it on casual users.", "labels": "requirement"}
+{"text": "Candidate: sometimes events get postponed last minute. Then all tickets need to remain valid\nContext: sometimes events get postponed last minute. Then all tickets need to remain valid", "labels": "requirement"}
+{"text": "Candidate: people might want refunds instead\nContext: people might want refunds instead", "labels": "requirement"}
+{"text": "Candidate: hybrid events—some people attend in person, others online\nContext: hybrid events—some people attend in person, others online", "labels": "requirement"}
+{"text": "Candidate: occasionally we have VIP guests who don't go through normal ticketing at all, so we need a way to manually add them\nContext: occasionally we have VIP guests who don't go through normal ticketing at all, so we need a way to manually add them", "labels": "requirement"}
+{"text": "Candidate: different check-in flows for those\nContext: different check-in flows for those", "labels": "requirement"}
+{"text": "Candidate: support for hybrid events and manual attendee additions?\\nParticipant: Yeah\nContext: support for hybrid events and manual attendee additions?\\nParticipant: Yeah", "labels": "requirement"}
+{"text": "Candidate: sometimes events get postponed last minute\nContext: Hmm… well, sometimes events get postponed last minute.", "labels": "requirement"}
+{"text": "Candidate: Hmm… well, sometimes events get postponed last minute\nContext: Hmm… well, sometimes events get postponed last minute.", "labels": "requirement"}
+{"text": "Candidate: Hmm… well, sometimes events get postponed last minute.\nContext: Hmm… well, sometimes events get postponed last minute.", "labels": "requirement"}
+{"text": "Candidate: Then all tickets need to remain valid\nContext: Then all tickets need to remain valid, but people might want refunds instead.", "labels": "requirement"}
+{"text": "Candidate: Then all tickets need to remain valid, but people might want refunds instead\nContext: Then all tickets need to remain valid, but people might want refunds instead.", "labels": "requirement"}
+{"text": "Candidate: but people might want refunds instead\nContext: Then all tickets need to remain valid, but people might want refunds instead.", "labels": "requirement"}
+{"text": "Candidate: Then all tickets need to remain valid, but people might want refunds instead.\nContext: Then all tickets need to remain valid, but people might want refunds instead.", "labels": "requirement"}
+{"text": "Candidate: Or hybrid events—some people attend in person\nContext: Or hybrid events—some people attend in person, others online.", "labels": "requirement"}
+{"text": "Candidate: Or hybrid events—some people attend in person, others online\nContext: Or hybrid events—some people attend in person, others online.", "labels": "requirement"}
+{"text": "Candidate: Or hybrid events—some people attend in person, others online.\nContext: Or hybrid events—some people attend in person, others online.", "labels": "requirement"}
+{"text": "Candidate: That complicates ticketing a lot\nContext: That complicates ticketing a lot.", "labels": "not_requirement"}
+{"text": "Candidate: That complicates ticketing a lot.\nContext: That complicates ticketing a lot.", "labels": "not_requirement"}
+{"text": "Candidate: so we need a way to manually add them\nContext: Also, occasionally we have VIP guests who don't go through normal ticketing at all, so we need a way to manually add them.", "labels": "requirement"}
+{"text": "Candidate: Also, occasionally we have VIP guests who don't go through normal ticketing at all, so we need a way to manually add them\nContext: Also, occasionally we have VIP guests who don't go through normal ticketing at all, so we need a way to manually add them.", "labels": "requirement"}
+{"text": "Candidate: occasionally we have VIP guests who don't go through normal ticketing at all\nContext: Also, occasionally we have VIP guests who don't go through normal ticketing at all, so we need a way to manually add them.", "labels": "requirement"}
+{"text": "Candidate: Also, occasionally we have VIP guests who don't go through normal ticketing at all, so we need a way to manually add them.\nContext: Also, occasionally we have VIP guests who don't go through normal ticketing at all, so we need a way to manually add them.", "labels": "requirement"}
+{"text": "Candidate: and maybe different check-in flows for those\nContext: Yeah, and maybe different check-in flows for those.", "labels": "requirement"}
+{"text": "Candidate: Yeah, and maybe different check-in flows for those\nContext: Yeah, and maybe different check-in flows for those.", "labels": "requirement"}
+{"text": "Candidate: Yeah, and maybe different check-in flows for those.\nContext: Yeah, and maybe different check-in flows for those.", "labels": "requirement"}
+{"text": "Candidate: integration with kitchen operations\nContext: integration with kitchen operations", "labels": "requirement"}
+{"text": "Candidate: if the kitchen is backed up, the system could slow down seating automatically\nContext: if the kitchen is backed up, the system could slow down seating automatically", "labels": "requirement"}
+{"text": "Candidate: it should assist decision-making\nContext: it should assist decision-making", "labels": "requirement"}
+{"text": "Candidate: Hmm, maybe integration with kitchen operations\nContext: Hmm, maybe integration with kitchen operations.", "labels": "requirement"}
+{"text": "Candidate: maybe integration with kitchen operations\nContext: Hmm, maybe integration with kitchen operations.", "labels": "requirement"}
+{"text": "Candidate: Hmm, maybe integration with kitchen operations.\nContext: Hmm, maybe integration with kitchen operations.", "labels": "requirement"}
+{"text": "Candidate: if the kitchen is backed up\nContext: Like, if the kitchen is backed up, the system could slow down seating automatically.", "labels": "requirement"}
+{"text": "Candidate: the system could slow down seating automatically\nContext: Like, if the kitchen is backed up, the system could slow down seating automatically.", "labels": "requirement"}
+{"text": "Candidate: Like, if the kitchen is backed up, the system could slow down seating automatically\nContext: Like, if the kitchen is backed up, the system could slow down seating automatically.", "labels": "requirement"}
+{"text": "Candidate: Like, if the kitchen is backed up, the system could slow down seating automatically.\nContext: Like, if the kitchen is backed up, the system could slow down seating automatically.", "labels": "requirement"}
+{"text": "Candidate: That would be huge\nContext: That would be huge.", "labels": "not_requirement"}
+{"text": "Candidate: That would be huge.\nContext: That would be huge.", "labels": "not_requirement"}
+{"text": "Candidate: But at the same time… we don't want it to override human judgment completely\nContext: But at the same time… we don't want it to override human judgment completely.", "labels": "not_requirement"}
+{"text": "Candidate: But at the same time… we don't want it to override human judgment completely.\nContext: But at the same time… we don't want it to override human judgment completely.", "labels": "not_requirement"}
+{"text": "Candidate: Sometimes you need to seat a VIP even if the kitchen's slammed\nContext: Sometimes you need to seat a VIP even if the kitchen's slammed.", "labels": "not_requirement"}
+{"text": "Candidate: Sometimes you need to seat a VIP even if the kitchen's slammed.\nContext: Sometimes you need to seat a VIP even if the kitchen's slammed.", "labels": "not_requirement"}
+{"text": "Candidate: So yeah, it should assist decision-making, not replace it\nContext: So yeah, it should assist decision-making, not replace it.", "labels": "requirement"}
+{"text": "Candidate: it should assist decision-making\nContext: So yeah, it should assist decision-making, not replace it.", "labels": "requirement"}
+{"text": "Candidate: So yeah, it should assist decision-making, not replace it.\nContext: So yeah, it should assist decision-making, not replace it.", "labels": "requirement"}
+{"text": "Candidate: Borrowing history is sensitive—what people read can reveal a lot. So access to that data should be restricted\nContext: Borrowing history is sensitive—what people read can reveal a lot. So access to that data should be restricted", "labels": "requirement"}
+{"text": "Candidate: maybe even anonymized after a while\nContext: maybe even anonymized after a while", "labels": "requirement"}
+{"text": "Candidate: it would be nice if the system remembered my reading history for recommendations\nContext: it would be nice if the system remembered my reading history for recommendations", "labels": "requirement"}
+{"text": "Candidate: Borrowing history is sensitive—what people read can reveal a lot\nContext: Borrowing history is sensitive—what people read can reveal a lot.", "labels": "requirement"}
+{"text": "Candidate: Borrowing history is sensitive—what people read can reveal a lot.\nContext: Borrowing history is sensitive—what people read can reveal a lot.", "labels": "requirement"}
+{"text": "Candidate: maybe even anonymized after a while\nContext: So access to that data should be restricted, maybe even anonymized after a while.", "labels": "requirement"}
+{"text": "Candidate: So access to that data should be restricted\nContext: So access to that data should be restricted, maybe even anonymized after a while.", "labels": "requirement"}
+{"text": "Candidate: But at the same time… it would be nice if the system remembered my reading history for recommendations\nContext: But at the same time… it would be nice if the system remembered my reading history for recommendations.", "labels": "requirement"}
+{"text": "Candidate: But at the same time… it would be nice if the system remembered my reading history for recommendations.\nContext: But at the same time… it would be nice if the system remembered my reading history for recommendations.", "labels": "requirement"}
+{"text": "Candidate: So, yeah—there's a contradiction there\nContext: So, yeah—there's a contradiction there.", "labels": "not_requirement"}
+{"text": "Candidate: yeah—there's a contradiction there\nContext: So, yeah—there's a contradiction there.", "labels": "not_requirement"}
+{"text": "Candidate: So, yeah—there's a contradiction there.\nContext: So, yeah—there's a contradiction there.", "labels": "not_requirement"}
+{"text": "Candidate: How should the system handle errors? Like payment failures or invalid data?\\nParticipant: Clear messages. Not those vague \"something went wrong\" things. Tell me what I did wrong and how to fix it\nContext: How should the system handle errors? Like payment failures or invalid data?\\nParticipant: Clear messages. Not those vague \"something went wrong\" things. Tell me what I did wrong and how to fix it", "labels": "requirement"}
+{"text": "Candidate: user-friendly error handling.\\nParticipant: Yeah, exactly\nContext: user-friendly error handling.\\nParticipant: Yeah, exactly", "labels": "requirement"}
+{"text": "Candidate: Not those vague \"something went wrong\" things\nContext: Not those vague \"something went wrong\" things.", "labels": "requirement"}
+{"text": "Candidate: Not those vague \"something went wrong\" things.\nContext: Not those vague \"something went wrong\" things.", "labels": "requirement"}
+{"text": "Candidate: Tell me what I did wrong and how to fix it\nContext: Tell me what I did wrong and how to fix it.", "labels": "requirement"}
+{"text": "Candidate: Tell me what I did wrong and how to fix it.\nContext: Tell me what I did wrong and how to fix it.", "labels": "requirement"}
+{"text": "Candidate: But don't dump technical stuff on me\nContext: But don't dump technical stuff on me.", "labels": "not_requirement"}
+{"text": "Candidate: But don't dump technical stuff on me.\nContext: But don't dump technical stuff on me.", "labels": "not_requirement"}
+{"text": "Candidate: Email marketing, social media, accounting… sometimes CRMs. It would be nice if the system could connect to those\nContext: Email marketing, social media, accounting… sometimes CRMs. It would be nice if the system could connect to those", "labels": "requirement"}
+{"text": "Candidate: robust integration handling?\\nParticipant: Yeah\nContext: robust integration handling?\\nParticipant: Yeah", "labels": "requirement"}
+{"text": "Candidate: Email marketing, social media, accounting… sometimes CRMs\nContext: Email marketing, social media, accounting… sometimes CRMs.", "labels": "requirement"}
+{"text": "Candidate: Email marketing, social media, accounting… sometimes CRMs.\nContext: Email marketing, social media, accounting… sometimes CRMs.", "labels": "requirement"}
+{"text": "Candidate: but… not in a way that breaks if one integration fails\nContext: It would be nice if the system could connect to those, but… not in a way that breaks if one integration fails.", "labels": "not_requirement"}
+{"text": "Candidate: It would be nice if the system could connect to those\nContext: It would be nice if the system could connect to those, but… not in a way that breaks if one integration fails.", "labels": "requirement"}
+{"text": "Candidate: It would be nice if the system could connect to those, but… not in a way that breaks if one integration fails\nContext: It would be nice if the system could connect to those, but… not in a way that breaks if one integration fails.", "labels": "not_requirement"}
+{"text": "Candidate: It would be nice if the system could connect to those, but… not in a way that breaks if one integration fails.\nContext: It would be nice if the system could connect to those, but… not in a way that breaks if one integration fails.", "labels": "not_requirement"}
+{"text": "Candidate: and it's a nightmare\nContext: That's happened before, and it's a nightmare.", "labels": "not_requirement"}
+{"text": "Candidate: That's happened before, and it's a nightmare\nContext: That's happened before, and it's a nightmare.", "labels": "not_requirement"}
+{"text": "Candidate: That's happened before, and it's a nightmare.\nContext: That's happened before, and it's a nightmare.", "labels": "not_requirement"}
+{"text": "Candidate: if the email system is down\nContext: Yeah, like, if the email system is down, ticket sales shouldn't stop.", "labels": "requirement"}
+{"text": "Candidate: Yeah, like, if the email system is down, ticket sales shouldn't stop\nContext: Yeah, like, if the email system is down, ticket sales shouldn't stop.", "labels": "not_requirement"}
+{"text": "Candidate: ticket sales shouldn't stop\nContext: Yeah, like, if the email system is down, ticket sales shouldn't stop.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, like, if the email system is down, ticket sales shouldn't stop.\nContext: Yeah, like, if the email system is down, ticket sales shouldn't stop.", "labels": "not_requirement"}
+{"text": "Candidate: I want it to do the boring stuff, but not make decisions for me\nContext: I want it to do the boring stuff, but not make decisions for me", "labels": "requirement"}
+{"text": "Candidate: (pauses) Yeah… I guess that's right\nContext: (pauses) Yeah… I guess that's right.", "labels": "not_requirement"}
+{"text": "Candidate: (pauses) Yeah… I guess that's right.\nContext: (pauses) Yeah… I guess that's right.", "labels": "not_requirement"}
+{"text": "Candidate: I want it to do the boring stuff\nContext: I want it to do the boring stuff, but not make decisions for me.", "labels": "requirement"}
+{"text": "Candidate: but not make decisions for me\nContext: I want it to do the boring stuff, but not make decisions for me.", "labels": "requirement"}
+{"text": "Candidate: I want it to do the boring stuff, but not make decisions for me\nContext: I want it to do the boring stuff, but not make decisions for me.", "labels": "requirement"}
+{"text": "Candidate: I want it to do the boring stuff, but not make decisions for me.\nContext: I want it to do the boring stuff, but not make decisions for me.", "labels": "requirement"}
+{"text": "Candidate: Welcome to real estate\nContext: Welcome to real estate.", "labels": "not_requirement"}
+{"text": "Candidate: Welcome to real estate.\nContext: Welcome to real estate.", "labels": "not_requirement"}
+{"text": "Candidate: If multiple users are searching or checking out items, it shouldn't slow down noticeably\nContext: If multiple users are searching or checking out items, it shouldn't slow down noticeably", "labels": "requirement"}
+{"text": "Candidate: It needs to be fast and consistent. Not just fast sometimes—always fast. Especially during peak hours, like afternoons or exam periods\nContext: It needs to be fast and consistent. Not just fast sometimes—always fast. Especially during peak hours, like afternoons or exam periods", "labels": "requirement"}
+{"text": "Candidate: uptime is critical\nContext: uptime is critical", "labels": "requirement"}
+{"text": "Candidate: There should be failover mechanisms\nContext: There should be failover mechanisms", "labels": "requirement"}
+{"text": "Candidate: maybe even offline modes for basic operations\nContext: maybe even offline modes for basic operations", "labels": "requirement"}
+{"text": "Candidate: if the network is down, staff should still be able to check out books locally and sync later\nContext: if the network is down, staff should still be able to check out books locally and sync later", "labels": "requirement"}
+{"text": "Candidate: It needs to be fast and consistent\nContext: It needs to be fast and consistent.", "labels": "requirement"}
+{"text": "Candidate: It needs to be fast and consistent.\nContext: It needs to be fast and consistent.", "labels": "requirement"}
+{"text": "Candidate: Not just fast sometimes—always fast\nContext: Not just fast sometimes—always fast.", "labels": "requirement"}
+{"text": "Candidate: Not just fast sometimes—always fast.\nContext: Not just fast sometimes—always fast.", "labels": "requirement"}
+{"text": "Candidate: like afternoons or exam periods\nContext: Especially during peak hours, like afternoons or exam periods.", "labels": "requirement"}
+{"text": "Candidate: Especially during peak hours\nContext: Especially during peak hours, like afternoons or exam periods.", "labels": "requirement"}
+{"text": "Candidate: Especially during peak hours, like afternoons or exam periods\nContext: Especially during peak hours, like afternoons or exam periods.", "labels": "requirement"}
+{"text": "Candidate: Especially during peak hours, like afternoons or exam periods.\nContext: Especially during peak hours, like afternoons or exam periods.", "labels": "requirement"}
+{"text": "Candidate: If multiple users are searching or checking out items, it shouldn't slow down noticeably\nContext: If multiple users are searching or checking out items, it shouldn't slow down noticeably.", "labels": "requirement"}
+{"text": "Candidate: it shouldn't slow down noticeably\nContext: If multiple users are searching or checking out items, it shouldn't slow down noticeably.", "labels": "requirement"}
+{"text": "Candidate: If multiple users are searching or checking out items\nContext: If multiple users are searching or checking out items, it shouldn't slow down noticeably.", "labels": "requirement"}
+{"text": "Candidate: If multiple users are searching or checking out items, it shouldn't slow down noticeably.\nContext: If multiple users are searching or checking out items, it shouldn't slow down noticeably.", "labels": "requirement"}
+{"text": "Candidate: uptime is critical—libraries rely on this system daily\nContext: Also, uptime is critical—libraries rely on this system daily.", "labels": "requirement"}
+{"text": "Candidate: Also, uptime is critical—libraries rely on this system daily\nContext: Also, uptime is critical—libraries rely on this system daily.", "labels": "requirement"}
+{"text": "Candidate: Also, uptime is critical—libraries rely on this system daily.\nContext: Also, uptime is critical—libraries rely on this system daily.", "labels": "requirement"}
+{"text": "Candidate: If it goes down\nContext: If it goes down, everything stops.", "labels": "requirement"}
+{"text": "Candidate: If it goes down, everything stops\nContext: If it goes down, everything stops.", "labels": "not_requirement"}
+{"text": "Candidate: If it goes down, everything stops.\nContext: If it goes down, everything stops.", "labels": "not_requirement"}
+{"text": "Candidate: maybe even offline modes for basic operations\nContext: There should be failover mechanisms, maybe even offline modes for basic operations.", "labels": "requirement"}
+{"text": "Candidate: There should be failover mechanisms\nContext: There should be failover mechanisms, maybe even offline modes for basic operations.", "labels": "requirement"}
+{"text": "Candidate: like if the network is down\nContext: Yeah, like if the network is down, staff should still be able to check out books locally and sync later.", "labels": "requirement"}
+{"text": "Candidate: staff should still be able to check out books locally and sync later\nContext: Yeah, like if the network is down, staff should still be able to check out books locally and sync later.", "labels": "requirement"}
+{"text": "Candidate: Yeah, like if the network is down, staff should still be able to check out books locally and sync later\nContext: Yeah, like if the network is down, staff should still be able to check out books locally and sync later.", "labels": "requirement"}
+{"text": "Candidate: Yeah, like if the network is down, staff should still be able to check out books locally and sync later.\nContext: Yeah, like if the network is down, staff should still be able to check out books locally and sync later.", "labels": "requirement"}
+{"text": "Candidate: It's like having a cash register that only works when the internet is up—it's not practical\nContext: It's like having a cash register that only works when the internet is up—it's not practical.", "labels": "not_requirement"}
+{"text": "Candidate: It's like having a cash register that only works when the internet is up—it's not practical.\nContext: It's like having a cash register that only works when the internet is up—it's not practical.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah—well, \"manage\" is a generous word\nContext: Yeah—well, \"manage\" is a generous word.", "labels": "not_requirement"}
+{"text": "Candidate: \"manage\" is a generous word\nContext: Yeah—well, \"manage\" is a generous word.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah—well, \"manage\" is a generous word.\nContext: Yeah—well, \"manage\" is a generous word.", "labels": "not_requirement"}
+{"text": "Candidate: It's kind of… scattered\nContext: It's kind of… scattered.", "labels": "not_requirement"}
+{"text": "Candidate: It's kind of… scattered.\nContext: It's kind of… scattered.", "labels": "not_requirement"}
+{"text": "Candidate: some notes in my phone\nContext: I've got listings in the MLS, obviously, then some in spreadsheets, some notes in my phone, emails… you know.", "labels": "not_requirement"}
+{"text": "Candidate: then some in spreadsheets\nContext: I've got listings in the MLS, obviously, then some in spreadsheets, some notes in my phone, emails… you know.", "labels": "not_requirement"}
+{"text": "Candidate: I've got listings in the MLS\nContext: I've got listings in the MLS, obviously, then some in spreadsheets, some notes in my phone, emails… you know.", "labels": "not_requirement"}
+{"text": "Candidate: I've got listings in the MLS, obviously, then some in spreadsheets, some notes in my phone, emails… you know\nContext: I've got listings in the MLS, obviously, then some in spreadsheets, some notes in my phone, emails… you know.", "labels": "not_requirement"}
+{"text": "Candidate: I've got listings in the MLS, obviously, then some in spreadsheets, some notes in my phone, emails… you know.\nContext: I've got listings in the MLS, obviously, then some in spreadsheets, some notes in my phone, emails… you know.", "labels": "not_requirement"}
+{"text": "Candidate: Clients are worse—half of them are in my head\nContext: Clients are worse—half of them are in my head.", "labels": "not_requirement"}
+{"text": "Candidate: Clients are worse—half of them are in my head.\nContext: Clients are worse—half of them are in my head.", "labels": "not_requirement"}
+{"text": "Candidate: It should feel… consistent and predictable\nContext: It should feel… consistent and predictable", "labels": "requirement"}
+{"text": "Candidate: I just want it to feel easy\nContext: I just want it to feel easy", "labels": "requirement"}
+{"text": "Candidate: one step is fast\nContext: Like, one step is fast, the next is slow.", "labels": "not_requirement"}
+{"text": "Candidate: the next is slow\nContext: Like, one step is fast, the next is slow.", "labels": "not_requirement"}
+{"text": "Candidate: Like, one step is fast, the next is slow\nContext: Like, one step is fast, the next is slow.", "labels": "not_requirement"}
+{"text": "Candidate: Like, one step is fast, the next is slow.\nContext: Like, one step is fast, the next is slow.", "labels": "not_requirement"}
+{"text": "Candidate: Or the UI changes between steps\nContext: Or the UI changes between steps.", "labels": "not_requirement"}
+{"text": "Candidate: Or the UI changes between steps.\nContext: Or the UI changes between steps.", "labels": "not_requirement"}
+{"text": "Candidate: It should feel… consistent and predictable\nContext: It should feel… consistent and predictable.", "labels": "requirement"}
+{"text": "Candidate: It should feel… consistent and predictable.\nContext: It should feel… consistent and predictable.", "labels": "requirement"}
+{"text": "Candidate: Even if it's not perfect, just don't surprise me in a bad way\nContext: Even if it's not perfect, just don't surprise me in a bad way.", "labels": "not_requirement"}
+{"text": "Candidate: Even if it's not perfect\nContext: Even if it's not perfect, just don't surprise me in a bad way.", "labels": "not_requirement"}
+{"text": "Candidate: just don't surprise me in a bad way\nContext: Even if it's not perfect, just don't surprise me in a bad way.", "labels": "not_requirement"}
+{"text": "Candidate: Even if it's not perfect, just don't surprise me in a bad way.\nContext: Even if it's not perfect, just don't surprise me in a bad way.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah… I guess I just want it to feel easy\nContext: Yeah… I guess I just want it to feel easy, even though there's a lot going on underneath.", "labels": "requirement"}
+{"text": "Candidate: even though there's a lot going on underneath\nContext: Yeah… I guess I just want it to feel easy, even though there's a lot going on underneath.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah… I guess I just want it to feel easy, even though there's a lot going on underneath\nContext: Yeah… I guess I just want it to feel easy, even though there's a lot going on underneath.", "labels": "requirement"}
+{"text": "Candidate: Yeah… I guess I just want it to feel easy, even though there's a lot going on underneath.\nContext: Yeah… I guess I just want it to feel easy, even though there's a lot going on underneath.", "labels": "requirement"}
+{"text": "Candidate: Real-time table availability\nContext: Real-time table availability", "labels": "requirement"}
+{"text": "Candidate: Real-time table availability\nContext: Real-time table availability, no question.", "labels": "requirement"}
+{"text": "Candidate: Real-time table availability, no question\nContext: Real-time table availability, no question.", "labels": "requirement"}
+{"text": "Candidate: Real-time table availability, no question.\nContext: Real-time table availability, no question.", "labels": "requirement"}
+{"text": "Candidate: If that's off by even a few minutes, everything cascades into chaos\nContext: If that's off by even a few minutes, everything cascades into chaos.", "labels": "not_requirement"}
+{"text": "Candidate: everything cascades into chaos\nContext: If that's off by even a few minutes, everything cascades into chaos.", "labels": "not_requirement"}
+{"text": "Candidate: If that's off by even a few minutes\nContext: If that's off by even a few minutes, everything cascades into chaos.", "labels": "not_requirement"}
+{"text": "Candidate: If that's off by even a few minutes, everything cascades into chaos.\nContext: If that's off by even a few minutes, everything cascades into chaos.", "labels": "not_requirement"}
+{"text": "Candidate: It should track stages—like seated, ordering, eating, dessert, bill requested, table being cleaned\nContext: It should track stages—like seated, ordering, eating, dessert, bill requested, table being cleaned", "labels": "requirement"}
+{"text": "Candidate: Each of those has a typical duration, and if the system learns that over time, it could predict availability more accurately\nContext: Each of those has a typical duration, and if the system learns that over time, it could predict availability more accurately", "labels": "requirement"}
+{"text": "Candidate: it should integrate with the POS system so when a bill is closed, the table status updates automatically\nContext: it should integrate with the POS system so when a bill is closed, the table status updates automatically", "labels": "requirement"}
+{"text": "Candidate: It should track stages—like seated, ordering, eating, dessert, bill requested, table being cleaned\nContext: It should track stages—like seated, ordering, eating, dessert, bill requested, table being cleaned.", "labels": "requirement"}
+{"text": "Candidate: It should track stages—like seated\nContext: It should track stages—like seated, ordering, eating, dessert, bill requested, table being cleaned.", "labels": "requirement"}
+{"text": "Candidate: It should track stages—like seated, ordering, eating, dessert, bill requested, table being cleaned.\nContext: It should track stages—like seated, ordering, eating, dessert, bill requested, table being cleaned.", "labels": "requirement"}
+{"text": "Candidate: if the system learns that over time\nContext: Each of those has a typical duration, and if the system learns that over time, it could predict availability more accurately.", "labels": "requirement"}
+{"text": "Candidate: Each of those has a typical duration\nContext: Each of those has a typical duration, and if the system learns that over time, it could predict availability more accurately.", "labels": "requirement"}
+{"text": "Candidate: Each of those has a typical duration, and if the system learns that over time, it could predict availability more accurately\nContext: Each of those has a typical duration, and if the system learns that over time, it could predict availability more accurately.", "labels": "requirement"}
+{"text": "Candidate: it could predict availability more accurately\nContext: Each of those has a typical duration, and if the system learns that over time, it could predict availability more accurately.", "labels": "requirement"}
+{"text": "Candidate: and if the system learns that over time\nContext: Each of those has a typical duration, and if the system learns that over time, it could predict availability more accurately.", "labels": "requirement"}
+{"text": "Candidate: Each of those has a typical duration, and if the system learns that over time, it could predict availability more accurately.\nContext: Each of those has a typical duration, and if the system learns that over time, it could predict availability more accurately.", "labels": "requirement"}
+{"text": "Candidate: Imagine it like a conveyor belt in a factory—each stage matters for throughput\nContext: Imagine it like a conveyor belt in a factory—each stage matters for throughput.", "labels": "not_requirement"}
+{"text": "Candidate: Imagine it like a conveyor belt in a factory—each stage matters for throughput.\nContext: Imagine it like a conveyor belt in a factory—each stage matters for throughput.", "labels": "not_requirement"}
+{"text": "Candidate: Also, it should integrate with the POS system so when a bill is closed, the table status updates automatically\nContext: Also, it should integrate with the POS system so when a bill is closed, the table status updates automatically.", "labels": "requirement"}
+{"text": "Candidate: it should integrate with the POS system so when a bill is closed\nContext: Also, it should integrate with the POS system so when a bill is closed, the table status updates automatically.", "labels": "requirement"}
+{"text": "Candidate: the table status updates automatically\nContext: Also, it should integrate with the POS system so when a bill is closed, the table status updates automatically.", "labels": "requirement"}
+{"text": "Candidate: Also, it should integrate with the POS system so when a bill is closed, the table status updates automatically.\nContext: Also, it should integrate with the POS system so when a bill is closed, the table status updates automatically.", "labels": "requirement"}
+{"text": "Candidate: Without that, hosts are constantly guessing\nContext: Without that, hosts are constantly guessing.", "labels": "not_requirement"}
+{"text": "Candidate: hosts are constantly guessing\nContext: Without that, hosts are constantly guessing.", "labels": "not_requirement"}
+{"text": "Candidate: Without that, hosts are constantly guessing.\nContext: Without that, hosts are constantly guessing.", "labels": "not_requirement"}
+{"text": "Candidate: Should the system notify you when a listing status changes?\\nParticipant: If it's my listing\nContext: Should the system notify you when a listing status changes?\\nParticipant: If it's my listing", "labels": "requirement"}
+{"text": "Candidate: alerts based on client preferences?\\nParticipant: Yeah\nContext: alerts based on client preferences?\\nParticipant: Yeah", "labels": "requirement"}
+{"text": "Candidate: not too many notifications\nContext: not too many notifications", "labels": "requirement"}
+{"text": "Candidate: If it's my listing\nContext: If it's my listing, yes.", "labels": "requirement"}
+{"text": "Candidate: If it's my listing, yes\nContext: If it's my listing, yes.", "labels": "requirement"}
+{"text": "Candidate: If it's my listing, yes.\nContext: If it's my listing, yes.", "labels": "requirement"}
+{"text": "Candidate: If it's not… maybe?\nContext: If it's not… maybe?", "labels": "requirement"}
+{"text": "Candidate: that'd be too much noise\nContext: Actually, no, that'd be too much noise.", "labels": "not_requirement"}
+{"text": "Candidate: Actually, no, that'd be too much noise\nContext: Actually, no, that'd be too much noise.", "labels": "not_requirement"}
+{"text": "Candidate: Actually, no, that'd be too much noise.\nContext: Actually, no, that'd be too much noise.", "labels": "not_requirement"}
+{"text": "Candidate: Or maybe just for certain clients—like if something matches their criteria\nContext: Or maybe just for certain clients—like if something matches their criteria.", "labels": "not_requirement"}
+{"text": "Candidate: Or maybe just for certain clients—like if something matches their criteria.\nContext: Or maybe just for certain clients—like if something matches their criteria.", "labels": "not_requirement"}
+{"text": "Candidate: not too many notifications\nContext: Like, \"hey, a 3-bedroom in this area just came up.\" But again, not too many notifications.", "labels": "requirement"}
+{"text": "Candidate: Like, \"hey, a 3-bedroom in this area just came up.\" But again, not too many notifications\nContext: Like, \"hey, a 3-bedroom in this area just came up.\" But again, not too many notifications.", "labels": "requirement"}
+{"text": "Candidate: a 3-bedroom in this area just came up.\" But again\nContext: Like, \"hey, a 3-bedroom in this area just came up.\" But again, not too many notifications.", "labels": "not_requirement"}
+{"text": "Candidate: Like, \"hey, a 3-bedroom in this area just came up.\" But again, not too many notifications.\nContext: Like, \"hey, a 3-bedroom in this area just came up.\" But again, not too many notifications.", "labels": "requirement"}
+{"text": "Candidate: How about event scheduling—sessions, speakers, that sort of thing?\\nParticipant: Yeah, for conferences especially. We usually have multiple tracks, speakers, rooms… it gets messy. It would be nice if the system could visualize that somehow, like a timeline or grid\nContext: How about event scheduling—sessions, speakers, that sort of thing?\\nParticipant: Yeah, for conferences especially. We usually have multiple tracks, speakers, rooms… it gets messy. It would be nice if the system could visualize that somehow, like a timeline or grid", "labels": "requirement"}
+{"text": "Candidate: schedules change all the time, so it should be easy to update without breaking everything\nContext: schedules change all the time, so it should be easy to update without breaking everything", "labels": "requirement"}
+{"text": "Candidate: dynamic schedule management?\\nParticipant: Yeah\nContext: dynamic schedule management?\\nParticipant: Yeah", "labels": "requirement"}
+{"text": "Candidate: notify attendees if something changes\nContext: notify attendees if something changes", "labels": "requirement"}
+{"text": "Candidate: selective notifications?\\nParticipant: Yeah\nContext: selective notifications?\\nParticipant: Yeah", "labels": "requirement"}
+{"text": "Candidate: let people opt in\nContext: let people opt in", "labels": "requirement"}
+{"text": "Candidate: Yeah, for conferences especially\nContext: Yeah, for conferences especially.", "labels": "requirement"}
+{"text": "Candidate: Yeah, for conferences especially.\nContext: Yeah, for conferences especially.", "labels": "requirement"}
+{"text": "Candidate: rooms… it gets messy\nContext: We usually have multiple tracks, speakers, rooms… it gets messy.", "labels": "requirement"}
+{"text": "Candidate: We usually have multiple tracks, speakers, rooms… it gets messy\nContext: We usually have multiple tracks, speakers, rooms… it gets messy.", "labels": "requirement"}
+{"text": "Candidate: We usually have multiple tracks\nContext: We usually have multiple tracks, speakers, rooms… it gets messy.", "labels": "requirement"}
+{"text": "Candidate: We usually have multiple tracks, speakers, rooms… it gets messy.\nContext: We usually have multiple tracks, speakers, rooms… it gets messy.", "labels": "requirement"}
+{"text": "Candidate: It would be nice if the system could visualize that somehow, like a timeline or grid\nContext: It would be nice if the system could visualize that somehow, like a timeline or grid.", "labels": "requirement"}
+{"text": "Candidate: It would be nice if the system could visualize that somehow\nContext: It would be nice if the system could visualize that somehow, like a timeline or grid.", "labels": "requirement"}
+{"text": "Candidate: like a timeline or grid\nContext: It would be nice if the system could visualize that somehow, like a timeline or grid.", "labels": "requirement"}
+{"text": "Candidate: It would be nice if the system could visualize that somehow, like a timeline or grid.\nContext: It would be nice if the system could visualize that somehow, like a timeline or grid.", "labels": "requirement"}
+{"text": "Candidate: so it should be easy to update without breaking everything\nContext: But also, schedules change all the time, so it should be easy to update without breaking everything.", "labels": "requirement"}
+{"text": "Candidate: But also, schedules change all the time, so it should be easy to update without breaking everything\nContext: But also, schedules change all the time, so it should be easy to update without breaking everything.", "labels": "requirement"}
+{"text": "Candidate: schedules change all the time\nContext: But also, schedules change all the time, so it should be easy to update without breaking everything.", "labels": "requirement"}
+{"text": "Candidate: But also, schedules change all the time, so it should be easy to update without breaking everything.\nContext: But also, schedules change all the time, so it should be easy to update without breaking everything.", "labels": "requirement"}
+{"text": "Candidate: Yeah, and maybe notify attendees if something changes?\nContext: Yeah, and maybe notify attendees if something changes?", "labels": "requirement"}
+{"text": "Candidate: and maybe notify attendees if something changes?\nContext: Yeah, and maybe notify attendees if something changes?", "labels": "requirement"}
+{"text": "Candidate: But not for every tiny update\nContext: But not for every tiny update, that'd be annoying.", "labels": "not_requirement"}
+{"text": "Candidate: But not for every tiny update, that'd be annoying\nContext: But not for every tiny update, that'd be annoying.", "labels": "not_requirement"}
+{"text": "Candidate: But not for every tiny update, that'd be annoying.\nContext: But not for every tiny update, that'd be annoying.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, like only major changes\nContext: Yeah, like only major changes.", "labels": "not_requirement"}
+{"text": "Candidate: like only major changes\nContext: Yeah, like only major changes.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, like only major changes.\nContext: Yeah, like only major changes.", "labels": "not_requirement"}
+{"text": "Candidate: Or maybe let people opt in… I'm not sure\nContext: Or maybe let people opt in… I'm not sure.", "labels": "requirement"}
+{"text": "Candidate: Or maybe let people opt in… I'm not sure.\nContext: Or maybe let people opt in… I'm not sure.", "labels": "requirement"}
+{"text": "Candidate: Should customers be able to book online themselves?\\nParticipant: Yes, absolutely\nContext: Should customers be able to book online themselves?\\nParticipant: Yes, absolutely", "labels": "requirement"}
+{"text": "Candidate: Mobile-first\nContext: Mobile-first", "labels": "requirement"}
+{"text": "Candidate: fast, no friction—if it takes more than, like, 30 seconds, they drop off\nContext: fast, no friction—if it takes more than, like, 30 seconds, they drop off", "labels": "requirement"}
+{"text": "Candidate: no friction—if it takes more than\nContext: Mobile-first, fast, no friction—if it takes more than, like, 30 seconds, they drop off.", "labels": "requirement"}
+{"text": "Candidate: flexible pricing rules?\\nParticipant: Yeah, flexible\nContext: flexible pricing rules?\\nParticipant: Yeah, flexible", "labels": "requirement"}
+{"text": "Candidate: sometimes we do weird pricing, like last-minute flash sales, so it shouldn't lock us out of that\nContext: sometimes we do weird pricing, like last-minute flash sales, so it shouldn't lock us out of that", "labels": "requirement"}
+{"text": "Candidate: but not confusing\nContext: but not confusing", "labels": "requirement"}
+{"text": "Candidate: sometimes at the door\nContext: Well, people buy online mostly, sometimes at the door.", "labels": "requirement"}
+{"text": "Candidate: people buy online mostly\nContext: Well, people buy online mostly, sometimes at the door.", "labels": "requirement"}
+{"text": "Candidate: We usually set up different ticket types—early bird\nContext: We usually set up different ticket types—early bird, VIP, group tickets… sometimes discount codes.", "labels": "requirement"}
+{"text": "Candidate: group tickets… sometimes discount codes\nContext: We usually set up different ticket types—early bird, VIP, group tickets… sometimes discount codes.", "labels": "requirement"}
+{"text": "Candidate: We usually set up different ticket types—early bird, VIP, group tickets… sometimes discount codes\nContext: We usually set up different ticket types—early bird, VIP, group tickets… sometimes discount codes.", "labels": "requirement"}
+{"text": "Candidate: We usually set up different ticket types—early bird, VIP, group tickets… sometimes discount codes.\nContext: We usually set up different ticket types—early bird, VIP, group tickets… sometimes discount codes.", "labels": "requirement"}
+{"text": "Candidate: It would be nice if the system could handle all that without us needing to… reconfigure everything every time\nContext: It would be nice if the system could handle all that without us needing to… reconfigure everything every time.", "labels": "requirement"}
+{"text": "Candidate: It would be nice if the system could handle all that without us needing to… reconfigure everything every time.\nContext: It would be nice if the system could handle all that without us needing to… reconfigure everything every time.", "labels": "requirement"}
+{"text": "Candidate: But also, sometimes we do weird pricing, like last-minute flash sales, so it shouldn't lock us out of that\nContext: But also, sometimes we do weird pricing, like last-minute flash sales, so it shouldn't lock us out of that.", "labels": "requirement"}
+{"text": "Candidate: sometimes we do weird pricing\nContext: But also, sometimes we do weird pricing, like last-minute flash sales, so it shouldn't lock us out of that.", "labels": "requirement"}
+{"text": "Candidate: so it shouldn't lock us out of that\nContext: But also, sometimes we do weird pricing, like last-minute flash sales, so it shouldn't lock us out of that.", "labels": "requirement"}
+{"text": "Candidate: like last-minute flash sales\nContext: But also, sometimes we do weird pricing, like last-minute flash sales, so it shouldn't lock us out of that.", "labels": "requirement"}
+{"text": "Candidate: But also, sometimes we do weird pricing, like last-minute flash sales, so it shouldn't lock us out of that.\nContext: But also, sometimes we do weird pricing, like last-minute flash sales, so it shouldn't lock us out of that.", "labels": "requirement"}
+{"text": "Candidate: Yeah, flexible, but not confusing\nContext: Yeah, flexible, but not confusing.", "labels": "requirement"}
+{"text": "Candidate: but not confusing\nContext: Yeah, flexible, but not confusing.", "labels": "requirement"}
+{"text": "Candidate: Yeah, flexible, but not confusing.\nContext: Yeah, flexible, but not confusing.", "labels": "requirement"}
+{"text": "Candidate: Like, I don't want to spend hours figuring out how to set a discount\nContext: Like, I don't want to spend hours figuring out how to set a discount.", "labels": "not_requirement"}
+{"text": "Candidate: I don't want to spend hours figuring out how to set a discount\nContext: Like, I don't want to spend hours figuring out how to set a discount.", "labels": "not_requirement"}
+{"text": "Candidate: Like, I don't want to spend hours figuring out how to set a discount.\nContext: Like, I don't want to spend hours figuring out how to set a discount.", "labels": "not_requirement"}
+{"text": "Candidate: Should users be able to manage their loans online?\\nParticipant: Yeah, like renewals, viewing due dates, fines\nContext: Should users be able to manage their loans online?\\nParticipant: Yeah, like renewals, viewing due dates, fines", "labels": "requirement"}
+{"text": "Candidate: Yeah, like renewals, viewing due dates, fines\nContext: Yeah, like renewals, viewing due dates, fines.", "labels": "requirement"}
+{"text": "Candidate: Yeah, like renewals, viewing due dates, fines.\nContext: Yeah, like renewals, viewing due dates, fines.", "labels": "requirement"}
+{"text": "Candidate: Maybe reporting… like sales numbers, attendance rates\nContext: Maybe reporting… like sales numbers, attendance rates", "labels": "requirement"}
+{"text": "Candidate: It would be nice if insights were just… there, without us having to dig for them\nContext: It would be nice if insights were just… there, without us having to dig for them", "labels": "requirement"}
+{"text": "Candidate: real-time could be useful for big events\nContext: real-time could be useful for big events", "labels": "requirement"}
+{"text": "Candidate: Maybe reporting… like sales numbers\nContext: Maybe reporting… like sales numbers, attendance rates.", "labels": "requirement"}
+{"text": "Candidate: Maybe reporting… like sales numbers, attendance rates\nContext: Maybe reporting… like sales numbers, attendance rates.", "labels": "requirement"}
+{"text": "Candidate: Maybe reporting… like sales numbers, attendance rates.\nContext: Maybe reporting… like sales numbers, attendance rates.", "labels": "requirement"}
+{"text": "Candidate: We usually look at that after the event\nContext: We usually look at that after the event, but not always in detail.", "labels": "not_requirement"}
+{"text": "Candidate: but not always in detail\nContext: We usually look at that after the event, but not always in detail.", "labels": "not_requirement"}
+{"text": "Candidate: We usually look at that after the event, but not always in detail\nContext: We usually look at that after the event, but not always in detail.", "labels": "not_requirement"}
+{"text": "Candidate: We usually look at that after the event, but not always in detail.\nContext: We usually look at that after the event, but not always in detail.", "labels": "not_requirement"}
+{"text": "Candidate: It would be nice if insights were just… there, without us having to dig for them\nContext: It would be nice if insights were just… there, without us having to dig for them.", "labels": "requirement"}
+{"text": "Candidate: It would be nice if insights were just… there\nContext: It would be nice if insights were just… there, without us having to dig for them.", "labels": "requirement"}
+{"text": "Candidate: without us having to dig for them\nContext: It would be nice if insights were just… there, without us having to dig for them.", "labels": "requirement"}
+{"text": "Candidate: It would be nice if insights were just… there, without us having to dig for them.\nContext: It would be nice if insights were just… there, without us having to dig for them.", "labels": "requirement"}
+{"text": "Candidate: But honestly, during the event, we don't really have time to look at reports\nContext: But honestly, during the event, we don't really have time to look at reports.", "labels": "not_requirement"}
+{"text": "Candidate: we don't really have time to look at reports\nContext: But honestly, during the event, we don't really have time to look at reports.", "labels": "not_requirement"}
+{"text": "Candidate: But honestly, during the event, we don't really have time to look at reports.\nContext: But honestly, during the event, we don't really have time to look at reports.", "labels": "not_requirement"}
+{"text": "Candidate: Although… real-time could be useful for big events\nContext: Although… real-time could be useful for big events.", "labels": "requirement"}
+{"text": "Candidate: Although… real-time could be useful for big events.\nContext: Although… real-time could be useful for big events.", "labels": "requirement"}
+{"text": "Candidate: it kind of depends\nContext: See, it kind of depends.", "labels": "not_requirement"}
+{"text": "Candidate: See, it kind of depends\nContext: See, it kind of depends.", "labels": "not_requirement"}
+{"text": "Candidate: See, it kind of depends.\nContext: See, it kind of depends.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, flexibility is the main thing, I guess\nContext: Yeah, flexibility is the main thing, I guess.", "labels": "not_requirement"}
+{"text": "Candidate: flexibility is the main thing\nContext: Yeah, flexibility is the main thing, I guess.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, flexibility is the main thing, I guess.\nContext: Yeah, flexibility is the main thing, I guess.", "labels": "not_requirement"}
+{"text": "Candidate: Every event is its own… chaos\nContext: Every event is its own… chaos.", "labels": "not_requirement"}
+{"text": "Candidate: Every event is its own… chaos.\nContext: Every event is its own… chaos.", "labels": "not_requirement"}
+{"text": "Candidate: the system should allow controlled overbooking, maybe based on historical no-show rates\nContext: the system should allow controlled overbooking, maybe based on historical no-show rates", "labels": "requirement"}
+{"text": "Candidate: cap it dynamically\nContext: cap it dynamically", "labels": "requirement"}
+{"text": "Candidate: Uh… yes and no\nContext: Uh… yes and no.", "labels": "not_requirement"}
+{"text": "Candidate: Uh… yes and no.\nContext: Uh… yes and no.", "labels": "not_requirement"}
+{"text": "Candidate: We do overbook slightly because of no-shows—it's just reality in this business\nContext: We do overbook slightly because of no-shows—it's just reality in this business.", "labels": "not_requirement"}
+{"text": "Candidate: We do overbook slightly because of no-shows—it's just reality in this business.\nContext: We do overbook slightly because of no-shows—it's just reality in this business.", "labels": "not_requirement"}
+{"text": "Candidate: we can't risk double-seating and making people wait too long\nContext: But at the same time, we can't risk double-seating and making people wait too long.", "labels": "not_requirement"}
+{"text": "Candidate: But at the same time\nContext: But at the same time, we can't risk double-seating and making people wait too long.", "labels": "not_requirement"}
+{"text": "Candidate: But at the same time, we can't risk double-seating and making people wait too long\nContext: But at the same time, we can't risk double-seating and making people wait too long.", "labels": "not_requirement"}
+{"text": "Candidate: But at the same time, we can't risk double-seating and making people wait too long.\nContext: But at the same time, we can't risk double-seating and making people wait too long.", "labels": "not_requirement"}
+{"text": "Candidate: but also cap it dynamically\nContext: So the system should allow controlled overbooking, maybe based on historical no-show rates, but also cap it dynamically.", "labels": "requirement"}
+{"text": "Candidate: maybe based on historical no-show rates\nContext: So the system should allow controlled overbooking, maybe based on historical no-show rates, but also cap it dynamically.", "labels": "requirement"}
+{"text": "Candidate: So the system should allow controlled overbooking\nContext: So the system should allow controlled overbooking, maybe based on historical no-show rates, but also cap it dynamically.", "labels": "requirement"}
+{"text": "Candidate: That's actually tricky, because on busy nights we want to maximize occupancy, but also maintain a good guest experience\nContext: That's actually tricky, because on busy nights we want to maximize occupancy, but also maintain a good guest experience.", "labels": "not_requirement"}
+{"text": "Candidate: but also maintain a good guest experience\nContext: That's actually tricky, because on busy nights we want to maximize occupancy, but also maintain a good guest experience.", "labels": "not_requirement"}
+{"text": "Candidate: because on busy nights we want to maximize occupancy\nContext: That's actually tricky, because on busy nights we want to maximize occupancy, but also maintain a good guest experience.", "labels": "not_requirement"}
+{"text": "Candidate: That's actually tricky, because on busy nights we want to maximize occupancy, but also maintain a good guest experience.\nContext: That's actually tricky, because on busy nights we want to maximize occupancy, but also maintain a good guest experience.", "labels": "not_requirement"}
+{"text": "Candidate: Those two don't always align\nContext: Those two don't always align.", "labels": "not_requirement"}
+{"text": "Candidate: Those two don't always align.\nContext: Those two don't always align.", "labels": "not_requirement"}
+{"text": "Candidate: If I pick a flight, it should hold it for a bit\nContext: If I pick a flight, it should hold it for a bit", "labels": "requirement"}
+{"text": "Candidate: limited reservation time windows?\\nParticipant: Yeah, like maybe 10–15 minutes\nContext: limited reservation time windows?\\nParticipant: Yeah, like maybe 10–15 minutes", "labels": "requirement"}
+{"text": "Candidate: sometimes I need more time to enter details… especially if I'm booking for multiple people\nContext: sometimes I need more time to enter details… especially if I'm booking for multiple people", "labels": "requirement"}
+{"text": "Candidate: If I pick a flight, it should hold it for a bit\nContext: If I pick a flight, it should hold it for a bit.", "labels": "requirement"}
+{"text": "Candidate: it should hold it for a bit\nContext: If I pick a flight, it should hold it for a bit.", "labels": "requirement"}
+{"text": "Candidate: If I pick a flight\nContext: If I pick a flight, it should hold it for a bit.", "labels": "requirement"}
+{"text": "Candidate: If I pick a flight, it should hold it for a bit.\nContext: If I pick a flight, it should hold it for a bit.", "labels": "requirement"}
+{"text": "Candidate: But not too long\nContext: But not too long, I guess, because others are booking too… so yeah, tricky.", "labels": "not_requirement"}
+{"text": "Candidate: But not too long, I guess, because others are booking too… so yeah, tricky\nContext: But not too long, I guess, because others are booking too… so yeah, tricky.", "labels": "not_requirement"}
+{"text": "Candidate: because others are booking too… so yeah\nContext: But not too long, I guess, because others are booking too… so yeah, tricky.", "labels": "not_requirement"}
+{"text": "Candidate: But not too long, I guess, because others are booking too… so yeah, tricky.\nContext: But not too long, I guess, because others are booking too… so yeah, tricky.", "labels": "not_requirement"}
+{"text": "Candidate: like maybe 10–15 minutes?\nContext: Yeah, like maybe 10–15 minutes?", "labels": "requirement"}
+{"text": "Candidate: Yeah, like maybe 10–15 minutes?\nContext: Yeah, like maybe 10–15 minutes?", "labels": "requirement"}
+{"text": "Candidate: But sometimes I need more time to enter details… especially if I'm booking for multiple people\nContext: But sometimes I need more time to enter details… especially if I'm booking for multiple people.", "labels": "requirement"}
+{"text": "Candidate: But sometimes I need more time to enter details… especially if I'm booking for multiple people.\nContext: But sometimes I need more time to enter details… especially if I'm booking for multiple people.", "labels": "requirement"}
+{"text": "Candidate: But that's how it feels as a user\nContext: But that's how it feels as a user.", "labels": "not_requirement"}
+{"text": "Candidate: But that's how it feels as a user.\nContext: But that's how it feels as a user.", "labels": "not_requirement"}
+{"text": "Candidate: it should cache the current state so we're not dead in the water if Wi-Fi drops\nContext: it should cache the current state so we're not dead in the water if Wi-Fi drops", "labels": "requirement"}
+{"text": "Candidate: Yeah, at least partial\nContext: Yeah, at least partial.", "labels": "not_requirement"}
+{"text": "Candidate: at least partial\nContext: Yeah, at least partial.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, at least partial.\nContext: Yeah, at least partial.", "labels": "not_requirement"}
+{"text": "Candidate: it should cache the current state so we're not dead in the water if Wi-Fi drops\nContext: Like, it should cache the current state so we're not dead in the water if Wi-Fi drops.", "labels": "requirement"}
+{"text": "Candidate: Like, it should cache the current state so we're not dead in the water if Wi-Fi drops\nContext: Like, it should cache the current state so we're not dead in the water if Wi-Fi drops.", "labels": "requirement"}
+{"text": "Candidate: Like, it should cache the current state so we're not dead in the water if Wi-Fi drops.\nContext: Like, it should cache the current state so we're not dead in the water if Wi-Fi drops.", "labels": "requirement"}
+{"text": "Candidate: It should feel modern, responsive\nContext: It should feel modern, responsive", "labels": "requirement"}
+{"text": "Candidate: Like, one part of the system works one way, another part differently\nContext: Like, one part of the system works one way, another part differently.", "labels": "not_requirement"}
+{"text": "Candidate: one part of the system works one way\nContext: Like, one part of the system works one way, another part differently.", "labels": "not_requirement"}
+{"text": "Candidate: Like, one part of the system works one way, another part differently.\nContext: Like, one part of the system works one way, another part differently.", "labels": "not_requirement"}
+{"text": "Candidate: outdated interfaces—they feel… clunky\nContext: Also, outdated interfaces—they feel… clunky.", "labels": "not_requirement"}
+{"text": "Candidate: Also, outdated interfaces—they feel… clunky\nContext: Also, outdated interfaces—they feel… clunky.", "labels": "not_requirement"}
+{"text": "Candidate: Also, outdated interfaces—they feel… clunky.\nContext: Also, outdated interfaces—they feel… clunky.", "labels": "not_requirement"}
+{"text": "Candidate: It should feel modern, responsive\nContext: It should feel modern, responsive.", "labels": "requirement"}
+{"text": "Candidate: It should feel modern\nContext: It should feel modern, responsive.", "labels": "requirement"}
+{"text": "Candidate: It should feel modern, responsive.\nContext: It should feel modern, responsive.", "labels": "requirement"}
+{"text": "Candidate: like how quickly a page loads or how smooth a transition is\nContext: Even small things, like how quickly a page loads or how smooth a transition is, affect trust.", "labels": "not_requirement"}
+{"text": "Candidate: Even small things, like how quickly a page loads or how smooth a transition is, affect trust\nContext: Even small things, like how quickly a page loads or how smooth a transition is, affect trust.", "labels": "not_requirement"}
+{"text": "Candidate: Even small things, like how quickly a page loads or how smooth a transition is, affect trust.\nContext: Even small things, like how quickly a page loads or how smooth a transition is, affect trust.", "labels": "not_requirement"}
+{"text": "Candidate: people assume the data is wrong too\nContext: If it feels slow or buggy, people assume the data is wrong too.", "labels": "not_requirement"}
+{"text": "Candidate: If it feels slow or buggy, people assume the data is wrong too\nContext: If it feels slow or buggy, people assume the data is wrong too.", "labels": "not_requirement"}
+{"text": "Candidate: If it feels slow or buggy\nContext: If it feels slow or buggy, people assume the data is wrong too.", "labels": "not_requirement"}
+{"text": "Candidate: If it feels slow or buggy, people assume the data is wrong too.\nContext: If it feels slow or buggy, people assume the data is wrong too.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah… I guess it all comes down to trust and efficiency\nContext: Yeah… I guess it all comes down to trust and efficiency.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah… I guess it all comes down to trust and efficiency.\nContext: Yeah… I guess it all comes down to trust and efficiency.", "labels": "not_requirement"}
+{"text": "Candidate: Filters, yeah. By budget, location, property type, stage of the deal—uh, buyer, seller, investor\nContext: Filters, yeah. By budget, location, property type, stage of the deal—uh, buyer, seller, investor", "labels": "requirement"}
+{"text": "Candidate: a client can be buying and selling at the same time, so… don't force them into one category\nContext: a client can be buying and selling at the same time, so… don't force them into one category", "labels": "requirement"}
+{"text": "Candidate: investor… although those overlap sometimes\nContext: By budget, location, property type, stage of the deal—uh, buyer, seller, investor… although those overlap sometimes.", "labels": "not_requirement"}
+{"text": "Candidate: By budget, location, property type, stage of the deal—uh, buyer, seller, investor… although those overlap sometimes\nContext: By budget, location, property type, stage of the deal—uh, buyer, seller, investor… although those overlap sometimes.", "labels": "requirement"}
+{"text": "Candidate: stage of the deal—uh\nContext: By budget, location, property type, stage of the deal—uh, buyer, seller, investor… although those overlap sometimes.", "labels": "requirement"}
+{"text": "Candidate: By budget, location, property type, stage of the deal—uh, buyer, seller, investor… although those overlap sometimes.\nContext: By budget, location, property type, stage of the deal—uh, buyer, seller, investor… although those overlap sometimes.", "labels": "requirement"}
+{"text": "Candidate: so… don't force them into one category\nContext: Yeah, like a client can be buying and selling at the same time, so… don't force them into one category.", "labels": "requirement"}
+{"text": "Candidate: Yeah, like a client can be buying and selling at the same time, so… don't force them into one category\nContext: Yeah, like a client can be buying and selling at the same time, so… don't force them into one category.", "labels": "requirement"}
+{"text": "Candidate: like a client can be buying and selling at the same time\nContext: Yeah, like a client can be buying and selling at the same time, so… don't force them into one category.", "labels": "requirement"}
+{"text": "Candidate: Yeah, like a client can be buying and selling at the same time, so… don't force them into one category.\nContext: Yeah, like a client can be buying and selling at the same time, so… don't force them into one category.", "labels": "requirement"}
+{"text": "Candidate: Systems do that, it's annoying\nContext: Systems do that, it's annoying.", "labels": "not_requirement"}
+{"text": "Candidate: Systems do that, it's annoying.\nContext: Systems do that, it's annoying.", "labels": "not_requirement"}
+{"text": "Candidate: It would be nice if check-in was smooth, like just scanning a QR code\nContext: It would be nice if check-in was smooth, like just scanning a QR code", "labels": "requirement"}
+{"text": "Candidate: the system should probably allow manual overrides\nContext: the system should probably allow manual overrides", "labels": "requirement"}
+{"text": "Candidate: both automated and manual check-in options?\\nParticipant: Yeah\nContext: both automated and manual check-in options?\\nParticipant: Yeah", "labels": "requirement"}
+{"text": "Candidate: checking people in with scanners… sometimes manually if the tech fails\nContext: Exporting CSVs, checking people in with scanners… sometimes manually if the tech fails.", "labels": "not_requirement"}
+{"text": "Candidate: Exporting CSVs, checking people in with scanners… sometimes manually if the tech fails\nContext: Exporting CSVs, checking people in with scanners… sometimes manually if the tech fails.", "labels": "not_requirement"}
+{"text": "Candidate: Exporting CSVs, checking people in with scanners… sometimes manually if the tech fails.\nContext: Exporting CSVs, checking people in with scanners… sometimes manually if the tech fails.", "labels": "not_requirement"}
+{"text": "Candidate: It would be nice if check-in was smooth\nContext: It would be nice if check-in was smooth, like just scanning a QR code and done.", "labels": "requirement"}
+{"text": "Candidate: It would be nice if check-in was smooth, like just scanning a QR code and done\nContext: It would be nice if check-in was smooth, like just scanning a QR code and done.", "labels": "requirement"}
+{"text": "Candidate: like just scanning a QR code and done\nContext: It would be nice if check-in was smooth, like just scanning a QR code and done.", "labels": "requirement"}
+{"text": "Candidate: It would be nice if check-in was smooth, like just scanning a QR code and done.\nContext: It would be nice if check-in was smooth, like just scanning a QR code and done.", "labels": "requirement"}
+{"text": "Candidate: But, you know, sometimes people show up with screenshots, or their phone dies, or their name is misspelled… so the system should probably allow manual overrides\nContext: But, you know, sometimes people show up with screenshots, or their phone dies, or their name is misspelled… so the system should probably allow manual overrides.", "labels": "requirement"}
+{"text": "Candidate: their name is misspelled… so the system should probably allow manual overrides\nContext: But, you know, sometimes people show up with screenshots, or their phone dies, or their name is misspelled… so the system should probably allow manual overrides.", "labels": "requirement"}
+{"text": "Candidate: or their phone dies\nContext: But, you know, sometimes people show up with screenshots, or their phone dies, or their name is misspelled… so the system should probably allow manual overrides.", "labels": "not_requirement"}
+{"text": "Candidate: sometimes people show up with screenshots\nContext: But, you know, sometimes people show up with screenshots, or their phone dies, or their name is misspelled… so the system should probably allow manual overrides.", "labels": "not_requirement"}
+{"text": "Candidate: or their name is misspelled… so the system should probably allow manual overrides\nContext: But, you know, sometimes people show up with screenshots, or their phone dies, or their name is misspelled… so the system should probably allow manual overrides.", "labels": "requirement"}
+{"text": "Candidate: But, you know, sometimes people show up with screenshots, or their phone dies, or their name is misspelled… so the system should probably allow manual overrides.\nContext: But, you know, sometimes people show up with screenshots, or their phone dies, or their name is misspelled… so the system should probably allow manual overrides.", "labels": "requirement"}
+{"text": "Candidate: Yeah, because things always go wrong at the entrance\nContext: Yeah, because things always go wrong at the entrance.", "labels": "not_requirement"}
+{"text": "Candidate: because things always go wrong at the entrance\nContext: Yeah, because things always go wrong at the entrance.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, because things always go wrong at the entrance.\nContext: Yeah, because things always go wrong at the entrance.", "labels": "not_requirement"}
+{"text": "Candidate: How should the system handle walk-in customers?\\nParticipant: It should queue them automatically\nContext: How should the system handle walk-in customers?\\nParticipant: It should queue them automatically", "labels": "requirement"}
+{"text": "Candidate: give realistic wait times\nContext: give realistic wait times", "labels": "requirement"}
+{"text": "Candidate: just accurate\nContext: just accurate", "labels": "requirement"}
+{"text": "Candidate: It should queue them automatically and give realistic wait times\nContext: It should queue them automatically and give realistic wait times.", "labels": "requirement"}
+{"text": "Candidate: It should queue them automatically and give realistic wait times.\nContext: It should queue them automatically and give realistic wait times.", "labels": "requirement"}
+{"text": "Candidate: just accurate\nContext: Nothing fancy, just accurate.", "labels": "requirement"}
+{"text": "Candidate: Nothing fancy, just accurate\nContext: Nothing fancy, just accurate.", "labels": "requirement"}
+{"text": "Candidate: Nothing fancy, just accurate.\nContext: Nothing fancy, just accurate.", "labels": "requirement"}
+{"text": "Candidate: the system should centralize all listings and client data into one database?\\nParticipant: Yeah\nContext: the system should centralize all listings and client data into one database?\\nParticipant: Yeah", "labels": "requirement"}
+{"text": "Candidate: I need to find a client in seconds\nContext: I need to find a client in seconds", "labels": "requirement"}
+{"text": "Candidate: Yeah, but not just dump it all there\nContext: Yeah, but not just dump it all there.", "labels": "not_requirement"}
+{"text": "Candidate: but not just dump it all there\nContext: Yeah, but not just dump it all there.", "labels": "not_requirement"}
+{"text": "Candidate: Yeah, but not just dump it all there.\nContext: Yeah, but not just dump it all there.", "labels": "not_requirement"}
+{"text": "Candidate: It has to be… usable\nContext: It has to be… usable.", "labels": "not_requirement"}
+{"text": "Candidate: It has to be… usable.\nContext: It has to be… usable.", "labels": "not_requirement"}
+{"text": "Candidate: I need to find a client in seconds\nContext: Like, I need to find a client in seconds, not scroll through a thousand names.", "labels": "requirement"}
+{"text": "Candidate: not scroll through a thousand names\nContext: Like, I need to find a client in seconds, not scroll through a thousand names.", "labels": "not_requirement"}
+{"text": "Candidate: Like, I need to find a client in seconds, not scroll through a thousand names\nContext: Like, I need to find a client in seconds, not scroll through a thousand names.", "labels": "requirement"}
+{"text": "Candidate: Like, I need to find a client in seconds, not scroll through a thousand names.\nContext: Like, I need to find a client in seconds, not scroll through a thousand names.", "labels": "requirement"}

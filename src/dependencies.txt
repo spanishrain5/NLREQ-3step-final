@@ -1,0 +1,13 @@
+numpy
+evaluate
+datasets
+transformers
+peft
+scikit-optimize
+rouge-score
+absl-py
+sentencepiece
+accelerate
+streamlit
+matplotlib
+seaborn

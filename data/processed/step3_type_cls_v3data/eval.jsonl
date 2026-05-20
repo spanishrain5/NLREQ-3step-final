@@ -1,0 +1,350 @@
+{"text": "Requirement:\nThe system shall provide full flight logs, including sensor data, mode changes, failsafe triggers and operator commands.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support exportable reports for compliance.", "label": "functional"}
+{"text": "Requirement:\nTracking shall be limited to the necessary minimum.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall enforce strict access controls.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide a scorecard report for executives that includes uptime, incident counts, MTTR and change failure rate.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide a drill-down report for operations managers that includes which teams cause most rollbacks, which services are fragile and which changes happened outside windows.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support clock in via badge swipes at entrances.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support clock in via a kiosk located in the maintenance shop.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support night call-outs on mobile.", "label": "functional"}
+{"text": "Requirement:\nResponse times for mobile call-outs shall be accurate.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall validate that mobile check-in occurs within the hospital perimeter.", "label": "functional"}
+{"text": "Requirement:\nLocation validation shall work in environments where GPS signal is bad.", "label": "non-functional"}
+{"text": "Requirement:\nContinuous tracking of staff shall be avoided.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall provide an offline buffer for clock-in events when the network is down.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to assign alerts to technicians.", "label": "functional"}
+{"text": "Requirement:\nThe system shall generate maintenance checklists for alerts.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide links to lockout/tagout procedures for alerts.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to schedule downtime windows with production.", "label": "functional"}
+{"text": "Requirement:\nThe system shall link to the required PPE for the specific asset.", "label": "functional"}
+{"text": "Requirement:\nThe system shall clearly flag safety-critical alerts, with flags such as \"risk of catastrophic failure\" and \"overheating beyond safe limit\".", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to attach permit references to alerts.", "label": "functional"}
+{"text": "Requirement:\nThe system shall link to the right safety procedure for the specific asset.", "label": "functional"}
+{"text": "Requirement:\nThe system shall integrate with the organization's permit-to-work system.", "label": "functional"}
+{"text": "Requirement:\nConcurrent use by 60 users shall be supported.", "label": "non-functional"}
+{"text": "Requirement:\nScalability shall support 120 concurrent users within one year.", "label": "non-functional"}
+{"text": "Requirement:\nStatus updates shall be delivered near-real-time, with latency of sub-second to a second.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall provide confirmation for commands, such as command sent, acknowledged by robot, executed.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support clear task ownership.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support clear task states.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support use by mixed roles such as designers, engineers, project managers and support staff.", "label": "functional"}
+{"text": "Requirement:\nTask updates shall be low friction.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall make the next user action obvious.", "label": "functional"}
+{"text": "Requirement:\nThe number of decisions required on each screen shall be minimized.", "label": "non-functional"}
+{"text": "Requirement:\nVisual hierarchy shall be strong, prioritizing title, status, owner and due date.", "label": "non-functional"}
+{"text": "Requirement:\nPlacement of actions across views shall remain consistent.", "label": "non-functional"}
+{"text": "Requirement:\nContrast shall be sufficient.", "label": "non-functional"}
+{"text": "Requirement:\nPrimary task actions such as comment, attach a design or changes status shall be presented without requiring users to scan excessive metadata.", "label": "non-functional"}
+{"text": "Requirement:\nKeyboard navigation shall be supported.", "label": "non-functional"}
+{"text": "Requirement:\nScreen reader labels shall be provided.", "label": "non-functional"}
+{"text": "Requirement:\nAccessibility shall be part of the design system from the start.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall allow to schedule staff across multiple units, such as ER, ICU, surgery, wards.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support unit-specific scheduling rules.", "label": "functional"}
+{"text": "Requirement:\nThe system shall enforce schedule building constraints, including staffing ratios, union rules, mandatory rest periods, on-call rotations and skill mix requirements.", "label": "functional"}
+{"text": "Requirement:\nLast-minute changes shall be handled without collapsing the overall schedule.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall store scheduling constraints as configurable rules.", "label": "functional"}
+{"text": "Requirement:\nThe system shall flag rule violations before the roster is published.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support hard constraints, such as legal rest periods, maximum weekly hours and mandatory breaks.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support policy constraints, such as consecutive night shifts, equal distribution of weekends and overtime limits unless approved.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support skill constraints, such as certifications like ACLS, ICU competency, OR scrub training and language requirements.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support union contract constraints, such as shift differentials, premium pay and rules about swapping shifts.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to submit shift swap requests.", "label": "functional"}
+{"text": "Requirement:\nThe system shall show who is eligible for a shift swap.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support approval of shift swap requests.", "label": "functional"}
+{"text": "Requirement:\nThe system shall filter eligible people for shift swap based on competency, authorization, rest rules, overtime, contract.", "label": "functional"}
+{"text": "Requirement:\nThe system shall show only people who can legally and safely take a shift as eligible for shift swap.", "label": "functional"}
+{"text": "Requirement:\nThe system shall remind users to take breaks.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to record when a user could not take a break.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support reason codes for overtime, such as \"patient emergency\" or \"handover delay\".", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide a dropdown menu of overtime reason codes.", "label": "functional"}
+{"text": "Requirement:\nThe system shall detect patterns in overtime reason codes.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow users to filter changes by service and time range.", "label": "functional"}
+{"text": "Requirement:\nSearch performance shall be fast.", "label": "non-functional"}
+{"text": "Requirement:\nDashboard performance shall be fast.", "label": "non-functional"}
+{"text": "Requirement:\nBursts of concurrent activity shall be handled.", "label": "non-functional"}
+{"text": "Requirement:\nIntegration updates shall be displayed quickly.", "label": "non-functional"}
+{"text": "Requirement:\nLoading of key pages shall complete in under two seconds.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall present requests for additional information in an explicit and structured format.", "label": "functional"}
+{"text": "Requirement:\nThe system shall display a deadline and provide a direct upload button for each requested document.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow users to ask follow-up questions without starting a new ticket.", "label": "functional"}
+{"text": "Requirement:\nThe system shall maintain a history of sent messages and responses.", "label": "functional"}
+{"text": "Requirement:\nControls shall be large, glove-friendly, and have clear labels and legible text.", "label": "non-functional"}
+{"text": "Requirement:\nCommon actions shall be reachable within two taps.", "label": "non-functional"}
+{"text": "Requirement:\nDirect access to the add-photo action during note logging shall be provided.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall link order history, shipment tracking and previous complaints to customer issue cases.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow users to create customer issue cases", "label": "functional"}
+{"text": "Requirement:\nThe system shall link customer issue cases to related customer profiles and orders.", "label": "functional"}
+{"text": "Requirement:\nThe system shall track the status of customer issue cases until closure.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow customer issue cases to be assigned to warehouse support.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support multiple decisions for customer issues, including refund, reship, partial credit, and escalate to warehouse or courier.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support SLA timers.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support both cloud and local deployment options.", "label": "functional"}
+{"text": "Requirement:\nThe system shall display the status of submitted documents, such as received, under review, needs clarification, approved, and rejected.", "label": "functional"}
+{"text": "Requirement:\nThe system shall display the department responsible for processing the submitted document.", "label": "functional"}
+{"text": "Requirement:\nThe system shall display the target processing time.", "label": "functional"}
+{"text": "Requirement:\nThe system shall clearly indicate what the agency needs from the submitting user, like missing attachment, wrong form or signature needed.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide reasons for target processing time changes, such as \"waiting for legal review\" or \"high volume\".", "label": "functional"}
+{"text": "Requirement:\nThe system shall support version control where every revision is preserved.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow reviewers to comment and suggest edits to documents without affecting the official copy.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support Word-like redlines, including insertions, deletions, comment threads.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to accept or reject suggested document changes.", "label": "functional"}
+{"text": "Requirement:\nThe system shall clearly indicate and enforce \"official version\" versus \"working draft\" status of documents.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide proper user management.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide logging.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide monitoring.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support deployment on a mix of on-premises servers and edge compute.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide a fleet management service that interfaces through ROS 2 or vendor APIs", "label": "functional"}
+{"text": "Requirement:\nThe system shall support a database for state and historical events.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide a message bus like MQTT or Kafka for telemetry.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide an API gateway for the user interface and integrations.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide a mapping service.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide versioning of the warehouse map, zones and speed limits.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide an operator user interface.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide a supervisor/administrator console.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support containerization using Kubernetes of Docker Compose.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide proper config management for services.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide secrets handling for sevices.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide clear separation between real-time control plane and reporting plane.", "label": "functional"}
+{"text": "Requirement:\nRobot command performance shall not be slowed down by analytics queries.", "label": "non-functional"}
+{"text": "Requirement:\nResponse times for core tasks shall be fast.", "label": "non-functional"}
+{"text": "Requirement:\nClarity of the user interface shall be ensured.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall support single sign-on when deployed in cloud.", "label": "functional"}
+{"text": "Requirement:\nCompliance when deployed in cloud shall be strong.", "label": "non-functional"}
+{"text": "Requirement:\nUpgrades when deployed on-premises shall be easy.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall support both cloud and on-premises deployment options.", "label": "functional"}
+{"text": "Requirement:\nDrone control loops shall have low latency.", "label": "non-functional"}
+{"text": "Requirement:\nDrone navigation shall be stable.", "label": "non-functional"}
+{"text": "Requirement:\nThe operator user interface shall receive telemetry updates in real-time.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall include timestamps with telemetry data.", "label": "functional"}
+{"text": "Requirement:\nThe system shall warn if telemetry data is stale.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide a local telemetry data feed from the vehicle.", "label": "functional"}
+{"text": "Requirement:\nBuffering of telemetry data shall be avoided.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall enforce role-based access.", "label": "functional"}
+{"text": "Requirement:\nThe system shall maintain audit logs.", "label": "functional"}
+{"text": "Requirement:\nStored and transmitted data shall be encrypted.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall allow to delete customer data.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to export customer data.", "label": "functional"}
+{"text": "Requirement:\nThe system shall include \"last updated by\" and timestamps.", "label": "functional"}
+{"text": "Requirement:\nLogging a deal shall require no more than two clicks.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall support segmentation, tags, custom fields and automation.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow users to enable advanced features gradually.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide simple default workflows.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support tags for different customer segments, such as VIPs, wholesale tier, lifetime value, \"high risk\" customers.", "label": "functional"}
+{"text": "Requirement:\nLoading of profiles and deal boards shall be immediate.", "label": "non-functional"}
+{"text": "Requirement:\nSearching by customer name, email or order number shall be fast.", "label": "non-functional"}
+{"text": "Requirement:\nUnsaved drafts and notes shall be preserved when the page refreshes.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall identify and display predicted equipment failures before actual failure occurs.", "label": "functional"}
+{"text": "Requirement:\nFailure predictions shall be presented in a trustworthy and actionable format.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall provide a dashboard that displays temperature, vibration and current draw data from sensors and PLC tags, as well as information from CMMS work orders.", "label": "functional"}
+{"text": "Requirement:\nThe system shall highlight equipment failure risks in the dashboard, such as \"bearing on Motor M12 trending bad\" or \"gearbox on Line 3 overheating\".", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide prioritized, actionable alerts with context.", "label": "functional"}
+{"text": "Requirement:\nThe system shall prioritize alerts based on risk and impact factors such as safety, downtime cost, production schedule and spare parts availability.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support alert confidence levels, such as \"high confidence failure in 10-20 hours\" or \"low confidence anomaly\".", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide early alerts about components that have high lead time.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support autonomous operation where the autopilot handles everything.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow operators to take manual control of drones instantly.", "label": "functional"}
+{"text": "Requirement:\nThe system shall enforce strict operating limits in urban areas.", "label": "functional"}
+{"text": "Requirement:\nAutonomous drone behavior shall be presented clearly enough for fast human understanding.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall support operation modes such as \"cautious\" and \"fast\".", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow users to create tickets.", "label": "functional"}
+{"text": "Requirement:\nThe systems shall allow owners to be assigned to tickets.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow priority levels to be defined for tickets.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow due dates to be defined for tickets.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow ticket filtering.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow bulk editing of tickets.", "label": "functional"}
+{"text": "Requirement:\nThe system shall enforce strong identity and access control.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support secure onboarding for wearables and sensors.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support network segmentation.", "label": "functional"}
+{"text": "Requirement:\nThe system shall enforce least privilege access principles.", "label": "functional"}
+{"text": "Requirement:\nStored and transmitted data shall be encrypted.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall support signed updates.", "label": "functional"}
+{"text": "Requirement:\nThe system shall maintain tamper-evident logs.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide identities with certificates and keys to each data source.", "label": "functional"}
+{"text": "Requirement:\nThe system support lifecycle management, including provision, rotating keys, revoking lost devices and handling replacement units.", "label": "functional"}
+{"text": "Requirement:\nThe system shall maintain a chain of trust from sensor to dashboard.", "label": "functional"}
+{"text": "Requirement:\nThe mobile user interface shall be clean.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall support quizzes with question banks, randomization, time limits and accommodations.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide exam integrity features.", "label": "functional"}
+{"text": "Requirement:\nExam integrity feature invasiveness shall be limited.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall support question randomization in quizzes.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support time windows in quizzes.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support plagiarism detection for essays.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support lockdown browser options for certain exams.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support open-book style questions.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support built-in accommodations, such as extra time, alternative formats and separate start times.", "label": "functional"}
+{"text": "Requirement:\nThe system shall automatically pull tasks from WMS.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to start a robot.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to stop a robot.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to pause a robot.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to reroute a robot.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to send a robot a safe standby spot.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to send a robot to charge.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to mark exceptions such as missing totes or blocked pick locations.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to push tasks back to the queue.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to assign tasks to human pickers.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to do fleet mode changes, such as slow speed in a zone because forklifts are active.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide safeguards to prevent robots from being sent into restricted areas.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support manual overrides, such as reassigning a batch or pausing a robot.", "label": "functional"}
+{"text": "Requirement:\nThe system shall integrate with GitHub and Jenkins by allowing tickets to be linked to branches, commits, PRs, builds and deployments.", "label": "functional"}
+{"text": "Requirement:\nThe system shall automatically show that a ticked is blocked if a related deployment to staging fails.", "label": "functional"}
+{"text": "Requirement:\nThe system shall automatically transition ticket status based on events like PR opened or merged.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow recording that a feature is behind a flag.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow users to visualize dependencies via a modern Gantt-like view.", "label": "functional"}
+{"text": "Requirement:\nThe system shall integrate with Git.", "label": "functional"}
+{"text": "Requirement:\nThe system shall integrate with CI/CD pipelines such as Jenkins, GitHub Actions and  Azure DevOps.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to create a maintenance request using a single button.", "label": "functional"}
+{"text": "Requirement:\nThe system shall automatically fill machine ID in the maintenance request.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to add notes and photos to maintenance requests.", "label": "functional"}
+{"text": "Requirement:\nSubmitting a maintenance request shall take about 15 seconds.", "label": "non-functional"}
+{"text": "Requirement:\nThe user interface shall provide big buttons when running on a tablet.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall allow to add voice notes to maintenance requests.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to pick from a list of maintenance request types, such as \"noise\", \"heat\", \"vibration\", \"jam\", \"leak\".", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to attach pictures to maintenance requests.", "label": "functional"}
+{"text": "Requirement:\nThe system shall show if maintenance has already been informed about an issue with statuses such as \"ticket created\", \"technician assigned\".", "label": "functional"}
+{"text": "Requirement:\nThe system shall link action items and postmortems to the work backlog.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide overtime reports.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide daily staffing dashboards.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide absence trend reports.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide staffing compliance reports.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support payroll export.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support bulk actions for tickets.", "label": "functional"}
+{"text": "Requirement:\nThe system shall only require the important fields for the specific case type.", "label": "functional"}
+{"text": "Requirement:\nThe user interface shall remain clean.", "label": "non-functional"}
+{"text": "Requirement:\nTicket handling shall be fast and low-friction.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall allow to customize workflows, fields and layouts.", "label": "functional"}
+{"text": "Requirement:\nSimplicity and ease of learning shall be ensured.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall integrate with email.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support email templates.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support email auto-logging by automatically saving email messaging under the corresponding ticket and customer profile.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow fast recording of call notes.", "label": "functional"}
+{"text": "Requirement:\nThe system shall match emails from customers to existing customer profiles and attach them to relevant open tickets or create new ones.", "label": "functional"}
+{"text": "Requirement:\nThe system shall suggest matches between email address and existing user profile.", "label": "functional"}
+{"text": "Requirement:\nThe system shall preserve email attachments when attaching them to tickets.", "label": "functional"}
+{"text": "Requirement:\nThe system shall automatically save the thread under the relevant ticket and customer profile when replying to a customer.", "label": "functional"}
+{"text": "Requirement:\nAvailability shall be maintained during deadlines.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall integrate with the organization's WMS for tasks and inventory, safety system logs and conveyor PLC alarms.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support 24/7 scheduling for facilities staff across multiple roles, including electricians, plumbers, HVAC technicians, security patrol, and cleaners.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide schedules for on-call rotations, emergency dispatch and planned maintenance coverage.", "label": "functional"}
+{"text": "Requirement:\nThe system shall display handoffs and coverage.", "label": "functional"}
+{"text": "Requirement:\nThe system shall log call-out time to respond, time on site and travel time depending on policy.", "label": "functional"}
+{"text": "Requirement:\nThe system shall escalate an unanswered on-call alert to the next assigned technician after 10 minutes.", "label": "functional"}
+{"text": "Requirement:\nThe system shall identify who is on-call and push the alert to that person.", "label": "functional"}
+{"text": "Requirement:\nThe system shall link incident records to relevant timesheet entries.", "label": "functional"}
+{"text": "Requirement:\nDisplayed robot state shall be accurate.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall prevent dropping of issued commands.", "label": "functional"}
+{"text": "Requirement:\nThe system shall prevent loss of logs.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to attach Figma links to tasks.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide previews of attached Figma links.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow versioning of design iterations.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow labelling of design iterations.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support resumable uploads.", "label": "functional"}
+{"text": "Requirement:\nBig file uploads shall be handled without crashing.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall automatically save drafts.", "label": "functional"}
+{"text": "Requirement:\nPortal availability during user working hours shall be maintained.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall provide reference numbers and timestamps for submissions.", "label": "functional"}
+{"text": "Requirement:\nThe system shall maintain an audit trail of submissions.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide downloadable proof of submission.", "label": "functional"}
+{"text": "Requirement:\nThe use of third-party pop-ups shall be avoided.", "label": "non-functional"}
+{"text": "Requirement:\nError messages shall be human-readable.", "label": "non-functional"}
+{"text": "Requirement:\nUser data shall be protected using HTTPS and secure login.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall support both cloud and on-premises deployment options.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support single sign-on.", "label": "functional"}
+{"text": "Requirement:\nThe system shall integrate with the organization's payroll system.", "label": "functional"}
+{"text": "Requirement:\nThe system shall integrate with the organization's HRIS.", "label": "functional"}
+{"text": "Requirement:\nThe system shall integrate with the organization's badge access system.", "label": "functional"}
+{"text": "Requirement:\nThe system shall enforce approval chains.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support digital signatures where required.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support strong authentication and attestation for documents.", "label": "functional"}
+{"text": "Requirement:\nApproval chains shall be provable.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall show which test cases are impacted if a user story changes.", "label": "functional"}
+{"text": "Requirement:\nThe system shall display acceptance criteria, linked test cases and the lastest test results within a user story.", "label": "functional"}
+{"text": "Requirement:\nThe system shall link a failed test to the defect ticket, build number, environment, logs and screenshots.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow versioning of tests, tieing them to specific releases or builds.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide coverage views for releases.", "label": "functional"}
+{"text": "Requirement:\nThe system shall link requirements to test cases, test runs, defects and releases.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide a component-based user interface with a documented design system.", "label": "functional"}
+{"text": "Requirement:\nSpacing, typography, and interaction patterns shall be consistent.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall use design tokens for spacing, color and typography to ensure user interface consistancy.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide a real dark mode.", "label": "functional"}
+{"text": "Requirement:\nFocus states for interactive elements shall be provided.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall allow teams to configure fields and views.", "label": "functional"}
+{"text": "Requirement:\nInteractive elements shall have minimum tap targets.", "label": "non-functional"}
+{"text": "Requirement:\nKeyboard navigation order shall be predictable.", "label": "non-functional"}
+{"text": "Requirement:\nThe layout shall be clean.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall provide a dark mode.", "label": "functional"}
+{"text": "Requirement:\nResponse time shall be fast.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall support reports tailored to different roles such as executives, QA and DevOps.", "label": "functional"}
+{"text": "Requirement:\nThe system shall automatically retrieve report data from Git and CI/CD logs.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support export of reporting data to Power BI and Tableau.", "label": "functional"}
+{"text": "Requirement:\nUse of functions such as logging time or closing a ticket shall require no more than two clicks.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall support different user interface views based on user roles.", "label": "functional"}
+{"text": "Requirement:\nThe user interface shall be clean.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall integrate with Shopify.", "label": "functional"}
+{"text": "Requirement:\nThe system shall integrate with the organization's shipping carriers.", "label": "functional"}
+{"text": "Requirement:\nThe system shall integrate with the organization's payment provider.", "label": "functional"}
+{"text": "Requirement:\nThe system shall display tracking and payment status within tickets.", "label": "functional"}
+{"text": "Requirement:\nFast performance at shift change shall be ensured.", "label": "non-functional"}
+{"text": "Requirement:\nBursts of hundreds of clock events within minutes plus schedule lookups on mobile shall be handled.", "label": "non-functional"}
+{"text": "Requirement:\nResilience to network issues shall be ensured.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall allow kiosks to operate in a limited offline mode.", "label": "functional"}
+{"text": "Requirement:\nThe system shall sync kiosk data when coming back online.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide clear confirmation to the user when kiosk data has been synced.", "label": "functional"}
+{"text": "Requirement:\nThe system shall integrate with the organization's inventory system and display part availability.", "label": "functional"}
+{"text": "Requirement:\nThe system shall integrate with Teams.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support the national e-ID login.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support qualified signatures.", "label": "functional"}
+{"text": "Requirement:\nAuthentication and signing shall not require multiple additional plugins.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall support two-factor authentication.", "label": "functional"}
+{"text": "Requirement:\nTwo-factor authentication shall be smooth.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall maintain uploaded files throughout the login and signing process.", "label": "functional"}
+{"text": "Requirement:\nThe system shall prevent user session expiration while signing.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide a signing flow consisting of steps like upload, review, sign and confirmation.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide a submission confirmation receipt in PDF format including a timestamp and reference number.", "label": "functional"}
+{"text": "Requirement:\nThe system shall validate documents before signing.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide remote access for onshore incident teams.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide controlled remote access via VPN and bastion.", "label": "functional"}
+{"text": "Requirement:\nCollection and retention of safety monitoring data shall be minimized.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall provide rich analytics, including historical movement patterns and near-miss analytics.", "label": "functional"}
+{"text": "Requirement:\nThe system shall run in a web browser.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support use on laptop devices.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support use on tablet devices.", "label": "functional"}
+{"text": "Requirement:\nUse of the system shall not require gaming PC hardware.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall enforce role-based access.", "label": "functional"}
+{"text": "Requirement:\nThe system shall maintain audit logs.", "label": "functional"}
+{"text": "Requirement:\nLocation tracking beyond clock events shall be avoided.", "label": "non-functional"}
+{"text": "Requirement:\nExposure of staff schedules shall be restricted.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall allow to search customer info.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support controlled change management.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support versioned configurations.", "label": "functional"}
+{"text": "Requirement:\nThe system shall require approval for configuration changes.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support rollbacks of configuration changes.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow rollback to a previous stable configuration through a single action.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support staged rollout by applying updates to a subset of robots or a test zone first and then expanding.", "label": "functional"}
+{"text": "Requirement:\nThe system shall validate configurations before applying them to prevent overlapping no-go zones and unreachable charging docks.", "label": "functional"}
+{"text": "Requirement:\nThe system shall maintain configuration versions with metadata, including who changed it, why, when and what environment.", "label": "functional"}
+{"text": "Requirement:\nThe system shall integrate with Shopify.", "label": "functional"}
+{"text": "Requirement:\nThe system shall integrate with Slack.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow tickets to be pushed to Slack.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow to make mistakes to learn while maintaining safety and grading consistency.", "label": "functional"}
+{"text": "Requirement:\nSmooth operation on low-end hardware shall be ensured.", "label": "non-functional"}
+{"text": "Requirement:\nLab simulation activities shall be realistic while being time-efficient for students.", "label": "non-functional"}
+{"text": "Requirement:\nThe system shall integrate with Jenkins or GitHub Actions for CI/CD.", "label": "functional"}
+{"text": "Requirement:\nThe system shall integrate with Playwright, Cypress or Allure.", "label": "functional"}
+{"text": "Requirement:\nThe system shall automatically attach the summary from a failed pipeline run to the related ticket and mark it as \"blocked by failing tests\".", "label": "functional"}
+{"text": "Requirement:\nThe system shall link project work to operational work, including deployments, maintenance windows, incident follow-ups and change management.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide visibility into scheduled changes, open risks and responsible teams.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide accountability information for work items including approvals, audit trails and owners.", "label": "functional"}
+{"text": "Requirement:\nThe system shall allow users to create change tickets.", "label": "functional"}
+{"text": "Requirement:\nThe system shall link change tickets to epics and stories.", "label": "functional"}
+{"text": "Requirement:\nThe system shall attach runbooks to change tickets.", "label": "functional"}
+{"text": "Requirement:\nThe system shall track approvals of change tickets.", "label": "functional"}
+{"text": "Requirement:\nThe system shall include scope, risk, rollback plan, impacted services, approval chain and security information in change records.", "label": "functional"}
+{"text": "Requirement:\nThe system shall prevent a change from being marked Ready to Deploy until required rollback steps are completed.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide dashboards for p95/p99 command latency, queue depth, dropped messages and robot connectivity.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support alerts with thresholds that notify staff if the threshold is exceeded.", "label": "functional"}
+{"text": "Requirement:\nThe system shall provide monitoring of metrics and logs, such as fleet health, command latency, battery stats, error rates and message broker backpressure.", "label": "functional"}
+{"text": "Requirement:\nThe system shall integrate with Slack.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support import from GitHub and Jira.", "label": "functional"}
+{"text": "Requirement:\nThe system shall support single sign-on using Azure AD and Okta.", "label": "functional"}
+{"text": "Requirement:\nThe system shall integrate with Figma.", "label": "functional"}
+{"text": "Requirement:\nThe system shall integrate with Teams for notifications.", "label": "functional"}
